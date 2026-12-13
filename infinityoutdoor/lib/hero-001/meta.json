@@ -1,0 +1,77 @@
+{
+ "id": "hero-001",
+ "category": "hero",
+ "also": [],
+ "layout": [
+  "video",
+  "sticky-scroll",
+  "quotes",
+  "centered",
+  "tall"
+ ],
+ "theme": "light",
+ "industry": "landscaping",
+ "heading": "Calm to your",
+ "source": {
+  "section": "hijaudaun-home--01-hero",
+  "page": "hijaudaun-home",
+  "number": 1,
+  "path": "sections/hero/hijaudaun-home--01-hero/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#4d65ff",
+   "--c-dark": "#11332b",
+   "--c-dark-2": "#333333",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 2,
+  "image": 6,
+  "link": 3
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a4780fe2775119e1481613c_star-svgrepo-com-2.svg",
+  "6a480f623a7547eaf05234c1_img-hero-land-p-1080.avif",
+  "6a480f623a7547eaf05234c1_img-hero-land-p-500.avif",
+  "6a480f623a7547eaf05234c1_img-hero-land-p-800.avif",
+  "6a480f623a7547eaf05234c1_img-hero-land.avif"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 20.5,
+ "classes": 37,
+ "path": "library/hero/hero-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1530,
+   "h_lib": 1530,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1170,
+   "h_lib": 1170,
+   "errors": []
+  }
+ }
+}

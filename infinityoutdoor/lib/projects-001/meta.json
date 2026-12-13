@@ -1,0 +1,84 @@
+{
+ "id": "projects-001",
+ "category": "projects",
+ "also": [],
+ "layout": [
+  "grid-3",
+  "repeating-items",
+  "slider",
+  "quotes",
+  "centered",
+  "tall"
+ ],
+ "theme": "mid",
+ "industry": "landscaping",
+ "heading": "Outdoor spaces",
+ "source": {
+  "section": "hijaudaun-home--05-projects-slider",
+  "page": "hijaudaun-home",
+  "number": 5,
+  "path": "sections/projects/hijaudaun-home--05-projects-slider/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#4d65ff",
+   "--c-dark": "#161514",
+   "--c-dark-2": "#11332b",
+   "--c-dark-3": "#333333",
+   "--c-dark-4": "#222222",
+   "--c-dark-5": "#000000",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#e6e8dd",
+   "--c-light-4": "#dddddd",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 2,
+  "image": 6,
+  "item": 3
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a47fe504063eafc6fc2a9a0_arrow-menu-left.svg",
+  "6a47ff2f538cd714cc6ae824_img-services-02-p-500.avif",
+  "6a47ff2f538cd714cc6ae824_img-services-02.avif",
+  "6a47ff2ff7f3dbff4b898449_img-services-01-p-500.avif",
+  "6a47ff2ff7f3dbff4b898449_img-services-01.avif",
+  "6a4a5cb1be53daa1c7b78cf7_img-featured-4-p-500.avif",
+  "6a4a5cb1be53daa1c7b78cf7_img-featured-4.avif"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 23.8,
+ "classes": 32,
+ "path": "library/projects/projects-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1056,
+   "h_lib": 1056,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}

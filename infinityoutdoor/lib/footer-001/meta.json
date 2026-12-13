@@ -1,0 +1,92 @@
+{
+ "id": "footer-001",
+ "category": "footer",
+ "also": [
+  "cta"
+ ],
+ "layout": [
+  "split-media-left",
+  "left-right",
+  "grid-3",
+  "repeating-items",
+  "full-bleed-media",
+  "centered",
+  "tall"
+ ],
+ "theme": "mid",
+ "industry": "landscaping",
+ "heading": "Ready to create a gardenYou’ll",
+ "source": {
+  "section": "hijaudaun-home--08-cta-footer",
+  "page": "hijaudaun-home",
+  "number": 8,
+  "path": "sections/footer/hijaudaun-home--08-cta-footer/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#4d65ff",
+   "--c-dark": "#161514",
+   "--c-dark-2": "#222222",
+   "--c-dark-3": "#11332b",
+   "--c-dark-4": "#333333",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#f3f5ee",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif",
+   "--f-alt": "\"Switzer Semibold\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 2,
+  "text": 1,
+  "image": 6,
+  "link": 19,
+  "item": 6
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792e6ebe286a203db0a2_Switzer-Semibold.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a480dae2e481ca6b91d60ef_bg-cta-landscape-p-1080.avif",
+  "6a480dae2e481ca6b91d60ef_bg-cta-landscape-p-500.avif",
+  "6a480dae2e481ca6b91d60ef_bg-cta-landscape-p-800.avif",
+  "6a480dae2e481ca6b91d60ef_bg-cta-landscape.avif",
+  "6a480eb3232a2945be755fa4_social-media-icon-01.svg",
+  "6a480eb3794d27997b36ea8b_social-media-icon-03.svg",
+  "6a480eb37a6f23b4a845d71d_social-media-icon-02.svg",
+  "6a480efa546b5829592f1980_company-logo-white.svg",
+  "6a480f22391b9ea04259842d_img-footer.avif"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 33.5,
+ "classes": 65,
+ "path": "library/footer/footer-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1272,
+   "h_lib": 1272,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1320,
+   "h_lib": 1320,
+   "errors": []
+  }
+ }
+}

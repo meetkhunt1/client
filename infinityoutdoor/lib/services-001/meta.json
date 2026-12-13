@@ -1,0 +1,92 @@
+{
+ "id": "services-001",
+ "category": "services",
+ "also": [],
+ "layout": [
+  "split-media-right",
+  "left-right",
+  "stacked-list",
+  "repeating-items",
+  "tabs",
+  "tall"
+ ],
+ "theme": "light",
+ "industry": "landscaping",
+ "heading": "All-in-one landscaping services for your",
+ "source": {
+  "section": "hijaudaun-home--04-services-tabs",
+  "page": "hijaudaun-home",
+  "number": 4,
+  "path": "sections/services/hijaudaun-home--04-services-tabs/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#4d65ff",
+   "--c-accent-4": "#182944",
+   "--c-dark": "#161514",
+   "--c-dark-2": "#11332b",
+   "--c-dark-3": "#333333",
+   "--c-dark-4": "#222222",
+   "--c-dark-5": "#000000",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#dddddd",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 2,
+  "text": 4,
+  "image": 8,
+  "link": 5,
+  "item": 3
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a477ac987688d9659fbabf7_icon-hijau-daun-03.svg",
+  "6a477aca841b24ccb7fc8ea2_icon-hijau-daun-06.svg",
+  "6a477acaad96a07a90047f47_icon-hijau-daun-04.svg",
+  "6a477acb257e45086c9c8d55_icon-hijau-daun-07.svg",
+  "6a4a5cb170325ae14ac52383_img-featured-3-p-500.avif",
+  "6a4a5cb170325ae14ac52383_img-featured-3.avif",
+  "6a4a5cb1843bc2ec3c775b47_img-featured-1-p-500.avif",
+  "6a4a5cb1843bc2ec3c775b47_img-featured-1.avif",
+  "6a4a5cb18a1508d3ea1d12af_img-featured-2-p-500.avif",
+  "6a4a5cb18a1508d3ea1d12af_img-featured-2.avif",
+  "6a4a5cb1be53daa1c7b78cf7_img-featured-4-p-500.avif",
+  "6a4a5cb1be53daa1c7b78cf7_img-featured-4.avif"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 21.2,
+ "classes": 34,
+ "path": "library/services/services-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1148,
+   "h_lib": 1148,
+   "errors": []
+  }
+ }
+}

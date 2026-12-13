@@ -1,0 +1,90 @@
+{
+ "id": "about-001",
+ "category": "about",
+ "also": [
+  "features",
+  "contact"
+ ],
+ "layout": [
+  "two-column",
+  "left-right",
+  "form",
+  "tall"
+ ],
+ "theme": "dark",
+ "industry": "landscaping",
+ "heading": "landscaping built to last.",
+ "source": {
+  "section": "hijaudaun-home--03-about-benefits-form",
+  "page": "hijaudaun-home",
+  "number": 3,
+  "path": "sections/about/hijaudaun-home--03-about-benefits-form/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#4d65ff",
+   "--c-accent-4": "#b42318",
+   "--c-accent-5": "#e23939",
+   "--c-accent-6": "#027a48",
+   "--c-dark": "#161514",
+   "--c-dark-2": "#11332b",
+   "--c-dark-3": "#333333",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#f3f5ee",
+   "--c-light-4": "#dddddd",
+   "--c-light-5": "#ffdede",
+   "--c-light-6": "#cccccc",
+   "--c-light-7": "#eeeeee",
+   "--c-light-8": "#fef3f2",
+   "--c-light-9": "#ecfdf3",
+   "--c-gray": "#999999",
+   "--c-gray-2": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 3,
+  "text": 1,
+  "image": 3,
+  "item": 3
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a477acd01fcab7e50a8bb19_icon-value-hijau-03.svg",
+  "6a477acd9bb5f94dad91abef_icon-value-hijau-01.svg",
+  "6a477acddc0b530d28ecbaaf_icon-value-hijau-02.svg"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 24.8,
+ "classes": 43,
+ "path": "library/about/about-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 946,
+   "h_lib": 946,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1480,
+   "h_lib": 1480,
+   "errors": []
+  }
+ }
+}

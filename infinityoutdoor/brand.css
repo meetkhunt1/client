@@ -1,0 +1,61 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-001, .hero-001, .projects-001, .services-001, .about-001, .process-001, .footer-001 {
+  --c-accent: #84C03C;
+  --c-dark-2: #171C36;
+  --c-light-2: #EAF6F1;
+  --c-light-3: #F4FAF7;
+  --f-heading: "Bebas Neue", Arial, sans-serif;
+  --f-body: "Inter", Arial, sans-serif;
+  --f-alt: "Inter", Arial, sans-serif;
+  --c-accent-2: #171C36;
+  --c-accent-3: #171C36;
+}
+.footer-001 {
+  --c-dark-3: #171C36;
+}
+.header-001 {
+  --c-accent-4: #171C36;
+}
+.services-001 {
+  --c-accent-4: #171C36;
+}
+.hero-001 {
+  --c-dark: #171C36;
+}
+.projects-001 {
+  --c-light-2: #FFFFFF;
+}
+/* Page adjustments (see redesign.json) */
+/* Hijau Daun is the only source page, so buttons/cards already share one system (pill buttons, rounded cards). */
+/* FONT: Bebas Neue ships one weight (400) and is already condensed; the template's 500-700 weights and negative tracking (made for its own font) faux-bold and squeeze it */
+[data-lib] h1,[data-lib] h2,[data-lib] h3,[data-lib] h4,[data-lib] h5,[data-lib] h6,[data-lib] [class*=heading-style]{font-weight:400!important;letter-spacing:.01em!important}
+.about-001 .custom-about-story{color:var(--_primitives---opacity--white-64);margin-top:1.5rem;max-width:32rem;font-size:1.125rem;line-height:1.6}
+/* HERO: calm and static (client brief: clean, not flashy). The template's scroll-grow photo (170vh sticky) becomes a plain photo under the text. */
+.hero-001 .hero-001__header-component{height:auto}
+.hero-001 .hero-001__header-content-bottom{position:relative;top:auto;height:auto;margin-top:3rem;padding-bottom:4rem;transform:none!important;width:100%}
+.hero-001 .hero-001__header-lightbox{width:100%;max-width:72rem;border-radius:24px;overflow:hidden}
+.hero-001 .hero-001__header-lightbox-image{height:auto;max-height:none;aspect-ratio:16/8;border-radius:24px;opacity:1!important;transform:none!important;filter:none!important}
+.hero-001 .hero-001__header-content{padding-top:9rem}
+.hero-001 .hero-001__wrapper-star,.hero-001 .hero-001__review .hero-001__text-size-small{opacity:1!important;transform:none!important}
+/* HEADER: the client's logo exists only in white, so the floating nav pill is solid navy (brand dark) instead of translucent white */
+.header-001 .header-001__nav-container{background-color:var(--c-dark-2);border-color:transparent;padding:14px 14px 14px 24px}
+.header-001 .header-001__navbar-logo{display:block;height:44px;width:auto}
+.header-001 a.header-001__menu-link{color:#fff}
+.header-001 a.header-001__menu-link:hover{color:var(--c-accent)}
+/* Bebas Neue (client heading font) is for headings only; buttons and menu links read better in the body font */
+[data-lib] a.w-button,[data-lib] input.w-button,.header-001 a.header-001__menu-link{font-family:var(--f-body);font-weight:500;font-size:1rem;letter-spacing:0}
+/* one card shape: process steps follow the 24px card radius instead of full pills */
+.process-001 .process-001__step-item{border-radius:24px}
+/* header CTA: the template's navbar button is a faint secondary style made for a white pill; on the navy pill it is the primary green */
+.header-001 a.header-001__is-navbar-button{background-color:var(--c-accent);border-color:var(--c-accent);color:var(--c-dark-2)}
+/* backgrounds alternate: mint hero, white work, mint services, navy about, mint process */
+.hero-001 .hero-001__section{background-color:var(--c-light-2)}
+/* mobile: hero clears the 2-line banner + nav pill; photo full width */
+@media (max-width:767px){.hero-001 .hero-001__header-content{padding-top:11rem}.hero-001 .hero-001__header-lightbox-image{aspect-ratio:4/3}.hero-001 .hero-001__header-content-bottom{margin-top:2rem;padding-bottom:3rem}}
+/* mobile menu: white hamburger on the navy pill; the opened panel is white, so its links go back to navy */
+.header-001 .header-001__menu-icons-line-top,.header-001 .header-001__menu-icons-line-middle,.header-001 .header-001__menu-icons-line-bottom{background-color:#fff}
+@media (max-width:991px){.header-001 a.header-001__menu-link{color:var(--c-dark-2)}}
+/* footer CTA photo: lighter navy tint instead of the near-black template overlay, so their work shows and the text stays readable */
+.footer-001 .footer-001__image-overlay-layer.footer-001__cta-overlay{background-color:rgba(23,28,54,.66)}
+/* PROCESS CTA bar: brand navy (the template bar read as near-black) */
+.process-001 .process-001__call-to-action{background-color:var(--c-dark-2)}

@@ -1,0 +1,72 @@
+{
+ "id": "header-001",
+ "category": "header",
+ "also": [],
+ "layout": [
+  "fixed"
+ ],
+ "theme": "light",
+ "industry": "landscaping",
+ "heading": "",
+ "source": {
+  "section": "hijaudaun-home--00-navbar",
+  "page": "hijaudaun-home",
+  "number": 0,
+  "path": "sections/header/hijaudaun-home--00-navbar/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#0082f3",
+   "--c-accent-4": "#4d65ff",
+   "--c-dark": "#222222",
+   "--c-dark-2": "#11332b",
+   "--c-dark-3": "#333333",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#dddddd",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif",
+   "--f-alt": "\"Switzer Semibold\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "image": 1,
+  "link": 6
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792e6ebe286a203db0a2_Switzer-Semibold.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a477b0650d93a822f996572_logo-hijau-daun.svg"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.js"
+ ],
+ "css_kb": 24.1,
+ "classes": 27,
+ "path": "library/header/header-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}
