@@ -1,0 +1,5 @@
+/* Page-level base for pages built from library sections. Sections bring all their own styles. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}
+body{margin:0}
+/* headers often overlay the next section (absolute/fixed); each section is isolated, so lift header sections above the rest */
+[data-lib^="header-"]{position:relative;z-index:100}

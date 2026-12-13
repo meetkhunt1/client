@@ -1,0 +1,79 @@
+{
+ "id": "process-001",
+ "category": "process",
+ "also": [],
+ "layout": [
+  "stacked-list",
+  "repeating-items",
+  "steps",
+  "centered",
+  "tall"
+ ],
+ "theme": "light",
+ "industry": "landscaping",
+ "heading": "A simple process from",
+ "source": {
+  "section": "hijaudaun-home--07-process",
+  "page": "hijaudaun-home",
+  "number": 7,
+  "path": "sections/process/hijaudaun-home--07-process/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#b6e400",
+   "--c-accent-2": "#3898ec",
+   "--c-accent-3": "#4d65ff",
+   "--c-dark": "#161514",
+   "--c-dark-2": "#11332b",
+   "--c-dark-3": "#333333",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#f4f3ea",
+   "--c-light-3": "#f3f5ee",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Switzer Medium\", Arial, sans-serif",
+   "--f-body": "\"Switzer Regular\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 2,
+  "image": 4,
+  "link": 1,
+  "item": 3
+ },
+ "assets": [
+  "6a47792e5ab4d3dcec52f976_Switzer-Regular.otf",
+  "6a47792eba27c267a6751e4b_Switzer-Medium.otf",
+  "6a477ac8ad1ce484fc95eaf0_icon-hijau-daun-02.svg",
+  "6a477ac987688d9659fbabf7_icon-hijau-daun-03.svg",
+  "6a477acb50d93a822f9941db_icon-hijau-daun-01.svg",
+  "6a480a962c66ebf6df5bd10c_icon-calender-land.svg"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 25.7,
+ "classes": 38,
+ "path": "library/process/process-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1008,
+   "h_lib": 1008,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}

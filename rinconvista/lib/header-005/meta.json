@@ -1,0 +1,81 @@
+{
+ "id": "header-005",
+ "category": "header",
+ "also": [],
+ "layout": [
+  "fixed"
+ ],
+ "theme": "light",
+ "industry": "roofing",
+ "heading": "",
+ "source": {
+  "section": "rofora-home--01-header-menu",
+  "page": "rofora-home",
+  "number": 1,
+  "path": "sections/header/rofora-home--01-header-menu/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#e8631a",
+   "--c-accent-2": "#ff4c24",
+   "--c-accent-3": "#bc210f",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#1c1c1c",
+   "--c-dark-3": "#242322",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#dddddd",
+   "--c-light-3": "#fef7ee",
+   "--c-gray": "#c8c8c8",
+   "--c-gray-2": "#b0b0b0"
+  },
+  "fonts": {
+   "--f-heading": "\"Inter Display Regular\", Arial, sans-serif",
+   "--f-body": "\"Inter Display Semi Bold\", Arial, sans-serif",
+   "--f-alt": "\"Inter Display Medium\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "text": 5,
+  "image": 6,
+  "link": 10
+ },
+ "assets": [
+  "6afc0026e0f898e080bf3ed1_InterDisplay-SemiBold.ttf",
+  "6afc005f364990f09bbe74f7_InterDisplay-Medium.ttf",
+  "6afc0089ece2c39edc51e783_InterDisplay-Regular.ttf",
+  "6afc36e236087dc7eca802a4_close.svg",
+  "6afc36e236087dc7eca802a5_faab2d4731d7f5e4d869eb3916f3a12d_Header-Right-Img.svg",
+  "6afc3a8bf3cac9e796a70fb8_6afb0fef5d6c3b04e68d4381ad4c9a02_hero-center-img-1.avif",
+  "6afc3cf24d09ec598541810f_call-icon.svg",
+  "6b14fd8e52222034ba5fe536_rofora-logo.svg",
+  "6b14fd8ee3909dca96ee5088_rofora-logo-white.svg"
+ ],
+ "needs": [
+  "lenis"
+ ],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 23.3,
+ "classes": 34,
+ "path": "library/header/header-005/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}

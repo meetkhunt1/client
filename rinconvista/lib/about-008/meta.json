@@ -1,0 +1,68 @@
+{
+ "id": "about-008",
+ "category": "about",
+ "also": [],
+ "layout": [],
+ "theme": "light",
+ "industry": "manufacturing",
+ "heading": "Why  MAB Production?",
+ "source": {
+  "section": "mab-production-home--02-why-us-intro",
+  "page": "mab-production-home",
+  "number": 2,
+  "path": "sections/about/mab-production-home--02-why-us-intro/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#061c4b",
+   "--c-accent-2": "#4d65ff",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#000000",
+   "--c-light": "#ffffff",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-body": "Neuehaas Display, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 1,
+  "text": 1,
+  "link": 3
+ },
+ "assets": [
+  "655c76d951d6c8021c02f7a5_NeueHaasDisplay-Roman.woff",
+  "655c76f3eae170bbdab49073_NeueHaasDisplay-Medium.woff",
+  "655c77115019dca5f8e3da7d_NeueHaasDisplay-Bold.woff",
+  "655c772577585731ee83142a_NeueHaasDisplay-Light.woff"
+ ],
+ "needs": [
+  "lenis"
+ ],
+ "vendor": [
+  "jquery.min.js"
+ ],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.js"
+ ],
+ "css_kb": 10.2,
+ "classes": 22,
+ "path": "library/about/about-008/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}

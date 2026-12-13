@@ -1,0 +1,79 @@
+{
+ "id": "services-008",
+ "category": "services",
+ "also": [],
+ "layout": [
+  "stacked-list",
+  "repeating-items",
+  "sticky-scroll",
+  "tall"
+ ],
+ "theme": "light",
+ "industry": "roofing",
+ "heading": "",
+ "source": {
+  "section": "rofora-home--04-services",
+  "page": "rofora-home",
+  "number": 4,
+  "path": "sections/services/rofora-home--04-services/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#e8631a",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#1c1c1c",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#fef7ee",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Inter Display Regular\", Arial, sans-serif",
+   "--f-body": "\"Inter Display Bold\", Arial, sans-serif",
+   "--f-alt": "\"Inter Display Semi Bold\", Arial, sans-serif",
+   "--f-alt-2": "\"Inter Display Medium\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "image": 4,
+  "link": 5,
+  "item": 16
+ },
+ "assets": [
+  "6afbffec6fd82820123073d8_InterDisplay-Bold.ttf",
+  "6afc0026e0f898e080bf3ed1_InterDisplay-SemiBold.ttf",
+  "6afc005f364990f09bbe74f7_InterDisplay-Medium.ttf",
+  "6afc0089ece2c39edc51e783_InterDisplay-Regular.ttf",
+  "6b110a89850abd07b66bea0b_6afd42caf4ad1563cc6430ea_service-img-1.avif",
+  "6b110a9e94e07ce63e934d31_6afd43527d7d32a979b14a26_service-img-2.avif",
+  "6b110fc85ba9d4b13efbf1dc_6b110e9fef1e1deeacc2152a_service-img-3.avif",
+  "6b110fd0e8dd9eafb1eda241_6b110edcce5cb6ed0d37f6b5_service-img-4.avif"
+ ],
+ "needs": [
+  "lenis"
+ ],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 25.1,
+ "classes": 30,
+ "path": "library/services/services-008/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 3078,
+   "h_lib": 3078,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 2646,
+   "h_lib": 2646,
+   "errors": []
+  }
+ }
+}

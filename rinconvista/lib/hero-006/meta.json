@@ -1,0 +1,75 @@
+{
+ "id": "hero-006",
+ "category": "hero",
+ "also": [],
+ "layout": [
+  "repeating-items",
+  "full-bleed-media",
+  "tall"
+ ],
+ "theme": "mid",
+ "industry": "roofing",
+ "heading": "Roofs that last",
+ "source": {
+  "section": "rofora-home--02-hero",
+  "page": "rofora-home",
+  "number": 2,
+  "path": "sections/hero/rofora-home--02-hero/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#e8631a",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#1c1c1c",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#fef7ee",
+   "--c-light-3": "#d2d2d2",
+   "--c-gray": "#c8c8c8"
+  },
+  "fonts": {
+   "--f-heading": "\"Inter Display Regular\", Arial, sans-serif",
+   "--f-body": "\"Inter Display Bold\", Arial, sans-serif",
+   "--f-alt": "\"Inter Display Semi Bold\", Arial, sans-serif",
+   "--f-alt-2": "\"Inter Display Medium\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 1,
+  "link": 1
+ },
+ "assets": [
+  "6afbffec6fd82820123073d8_InterDisplay-Bold.ttf",
+  "6afc0026e0f898e080bf3ed1_InterDisplay-SemiBold.ttf",
+  "6afc005f364990f09bbe74f7_InterDisplay-Medium.ttf",
+  "6afc0089ece2c39edc51e783_InterDisplay-Regular.ttf",
+  "6afc3932b096fa8f69b24b75_9777fe84bb97049ebaff817e0781b88c_hero-bg.avif"
+ ],
+ "needs": [
+  "lenis"
+ ],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 27.5,
+ "classes": 21,
+ "path": "library/hero/hero-006/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 900,
+   "h_lib": 900,
+   "errors": []
+  }
+ }
+}

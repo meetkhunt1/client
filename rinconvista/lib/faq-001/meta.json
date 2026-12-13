@@ -1,0 +1,74 @@
+{
+ "id": "faq-001",
+ "category": "faq",
+ "also": [],
+ "layout": [
+  "two-column",
+  "left-right",
+  "stacked-list",
+  "repeating-items",
+  "accordion",
+  "tall"
+ ],
+ "theme": "light",
+ "industry": "construction",
+ "heading": "The most common questions",
+ "source": {
+  "section": "adeco-home--09-faq",
+  "page": "adeco-home",
+  "number": 9,
+  "path": "sections/faq/adeco-home--09-faq/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#d73c3f",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#454545",
+   "--c-dark-3": "#000000",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#dedede",
+   "--c-gray": "#c8c8c8",
+   "--c-gray-2": "#767676"
+  },
+  "fonts": {
+   "--f-body": "Switzer, Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "title": 7,
+  "text": 6,
+  "link": 1,
+  "item": 5
+ },
+ "assets": [
+  "6ad96e50391ccb61b34d1ec5_Switzer-Regular.woff2",
+  "6ad96e50517f72be1513d3ee_Switzer-Medium.woff2",
+  "6ad96e50661c8fe32159985a_Switzer-Bold.woff2",
+  "6ad96e5099abf625fa87bd06_Switzer-Semibold.woff2"
+ ],
+ "needs": [],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js"
+ ],
+ "css_kb": 45.3,
+ "classes": 46,
+ "path": "library/faq/faq-001/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1035,
+   "h_lib": 1035,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1142,
+   "h_lib": 1142,
+   "errors": []
+  }
+ }
+}

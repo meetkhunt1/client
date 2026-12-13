@@ -1,0 +1,103 @@
+{
+ "id": "footer-006",
+ "category": "footer",
+ "also": [
+  "contact",
+  "cta"
+ ],
+ "layout": [
+  "two-column",
+  "left-right",
+  "stacked-list",
+  "repeating-items",
+  "form",
+  "full-bleed-media",
+  "tall"
+ ],
+ "theme": "dark",
+ "industry": "roofing",
+ "heading": "",
+ "source": {
+  "section": "rofora-home--10-footer-contact-form",
+  "page": "rofora-home",
+  "number": 10,
+  "path": "sections/footer/rofora-home--10-footer-contact-form/"
+ },
+ "tokens": {
+  "colors": {
+   "--c-accent": "#3898ec",
+   "--c-accent-2": "#e8631a",
+   "--c-accent-3": "#fad8ae",
+   "--c-accent-4": "#3a5000",
+   "--c-accent-5": "#d5ff4c",
+   "--c-dark": "#333333",
+   "--c-dark-2": "#1c1c1c",
+   "--c-dark-3": "#1c2b38",
+   "--c-light": "#ffffff",
+   "--c-light-2": "#fef7ee",
+   "--c-light-3": "#dddddd",
+   "--c-light-4": "#ffdede",
+   "--c-light-5": "#cccccc",
+   "--c-light-6": "#eeeeee",
+   "--c-light-7": "#d2d2d2",
+   "--c-light-8": "#fbf8ef",
+   "--c-gray": "#999999",
+   "--c-gray-2": "#c8c8c8",
+   "--c-gray-3": "#5a5a5a",
+   "--c-gray-4": "#b2b2b2"
+  },
+  "fonts": {
+   "--f-heading": "\"Inter Display Regular\", Arial, sans-serif",
+   "--f-body": "\"Inter Display Bold\", Arial, sans-serif",
+   "--f-alt": "\"Inter Display Semi Bold\", Arial, sans-serif",
+   "--f-alt-2": "\"Inter Display Medium\", Arial, sans-serif"
+  }
+ },
+ "font_imports": [],
+ "slots": {
+  "text": 1,
+  "image": 3,
+  "link": 8,
+  "item": 4
+ },
+ "assets": [
+  "6afbffec6fd82820123073d8_InterDisplay-Bold.ttf",
+  "6afc0026e0f898e080bf3ed1_InterDisplay-SemiBold.ttf",
+  "6afc005f364990f09bbe74f7_InterDisplay-Medium.ttf",
+  "6afc0089ece2c39edc51e783_InterDisplay-Regular.ttf",
+  "6afd92b9b1b46a3abbcb6bcc_footer.avif",
+  "6afe82deac58f75b4b69b0b6_footer-bottom-shap-p-1080.avif",
+  "6afe82deac58f75b4b69b0b6_footer-bottom-shap-p-500.avif",
+  "6afe82deac58f75b4b69b0b6_footer-bottom-shap-p-800.avif",
+  "6afe82deac58f75b4b69b0b6_footer-bottom-shap.avif",
+  "6b14fd8ee3909dca96ee5088_rofora-logo-white.svg",
+  "6b14fd8ee3909dca96ee509b_rofora-footer-logo.svg"
+ ],
+ "needs": [
+  "lenis"
+ ],
+ "vendor": [],
+ "files": [
+  "section.html",
+  "section.css",
+  "section.data.js",
+  "section.js"
+ ],
+ "css_kb": 35.6,
+ "classes": 46,
+ "path": "library/footer/footer-006/",
+ "verify": {
+  "1440": {
+   "diff_pct": 0.0,
+   "h_ref": 1571,
+   "h_lib": 1571,
+   "errors": []
+  },
+  "390": {
+   "diff_pct": 0.0,
+   "h_ref": 1627,
+   "h_lib": 1627,
+   "errors": []
+  }
+ }
+}
