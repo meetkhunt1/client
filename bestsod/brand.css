@@ -1,0 +1,41 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-001, .hero-001, .projects-001, .services-001, .about-001, .process-001, .footer-001 {
+  --c-accent: #2f6b1f;
+  --c-dark-2: #15200f;
+  --c-light-2: #f3f6ef;
+  --c-light-3: #e4ebdc;
+  --c-accent-2: #15200f;
+  --c-accent-3: #15200f;
+  --f-heading: 'Archivo', sans-serif;
+  --f-alt: 'Inter', sans-serif;
+  --f-body: 'Inter', sans-serif;
+}
+.footer-001 {
+  --c-dark-3: #15200f;
+}
+.header-001 {
+  --c-accent-4: #15200f;
+}
+.services-001 {
+  --c-accent-4: #15200f;
+}
+.hero-001 {
+  --c-dark: #15200f;
+}
+.projects-001 {
+  --c-light-2: #FFFFFF;
+}
+/* Page adjustments (see redesign.json) */
+/* Hijau Daun is the only source page: pill buttons, 24px cards. */
+.hero-001 .hero-001__header-component{height:auto}.hero-001 .hero-001__header-content-bottom{position:relative;top:auto;height:auto;margin-top:3rem;padding-bottom:4rem;transform:none!important;width:100%}.hero-001 .hero-001__header-lightbox{width:100%;max-width:72rem;border-radius:24px;overflow:hidden}.hero-001 .hero-001__header-lightbox-image{height:auto;max-height:none;aspect-ratio:16/8;border-radius:24px;opacity:1!important;transform:none!important;filter:none!important;object-fit:cover}.hero-001 .hero-001__header-content{padding-top:9rem}.hero-001 .hero-001__wrapper-star,.hero-001 .hero-001__review .hero-001__text-size-small{opacity:1!important;transform:none!important}.hero-001 .hero-001__section{background-color:var(--c-light-2)}
+@media (max-width:767px){.hero-001 .hero-001__header-content{padding-top:11rem}.hero-001 .hero-001__header-lightbox-image{aspect-ratio:4/3}.hero-001 .hero-001__header-content-bottom{margin-top:2rem;padding-bottom:3rem}}
+.process-001 .process-001__step-item{border-radius:24px}.process-001 .process-001__call-to-action{background-color:var(--c-dark-2)}
+.about-001 .custom-about-story{color:var(--_primitives---opacity--white-64);margin-top:1.5rem;max-width:32rem;font-size:1.125rem;line-height:1.6}
+.footer-001 .footer-001__image-overlay-layer.footer-001__cta-overlay{background-color:rgba(0,0,0,.6)}
+.header-001 .header-001__navbar-logo{display:block;height:48px;width:auto}
+.header-001 .header-001__nav-container{background-color:var(--c-dark-2);border-color:transparent;padding:14px 14px 14px 24px}.header-001 a.header-001__menu-link{color:#fff}.header-001 a.header-001__menu-link:hover{color:var(--c-accent)}.header-001 a.header-001__is-navbar-button{background-color:var(--c-accent);border-color:var(--c-accent);color:var(--c-dark-2)}.header-001 .header-001__menu-icons-line-top,.header-001 .header-001__menu-icons-line-middle,.header-001 .header-001__menu-icons-line-bottom{background-color:#fff}@media (max-width:991px){.header-001 a.header-001__menu-link{color:var(--c-dark-2)}}
+.header-001 .custom-wordmark{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.35rem;color:#fff;white-space:nowrap;letter-spacing:-.01em}@media (max-width:767px){.header-001 .custom-wordmark{font-size:1.05rem}}
+.footer-001 .custom-wordmark{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.6rem}
+.hero-001 .hero-001__button:not(.hero-001__is-secondary),.services-001 .services-001__button:not(.services-001__is-secondary),.about-001 .about-001__button:not(.about-001__is-secondary),.process-001 .process-001__button:not(.process-001__is-secondary),.footer-001 .footer-001__button:not(.footer-001__is-secondary),.header-001 .header-001__button:not(.header-001__is-secondary){color:#fff}
+.header-001 .header-001__banner-content,.header-001 .header-001__banner-content *{color:#fff}
+.header-001 .header-001__banner-close-button{color:#fff}
