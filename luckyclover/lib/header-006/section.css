@@ -1,0 +1,123 @@
+/* header-006  ·  header  ·  our library code (design from group-delta-home, section 0)
+   Rebrand: override the tokens below on .header-006. Classes: .header-006__*. */
+.header-006{
+  --c-accent: #ce1d2b;
+  --c-accent-2: #b4232f;
+  --c-dark: #171729;
+  --c-light: #f5f4ef;
+  --c-light-2: #ffffff;
+  --f-body: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  display:block;
+  isolation:isolate;   /* z-index:-1 layers (video backgrounds) stay above the section background, as on the original page */
+}
+@layer theme{
+.header-006, :where(.header-006) :host{--font-sans:var(--f-body);--default-font-family:var(--font-sans)}
+}
+@layer base{
+:where(.header-006) *, :where(.header-006) :after, :where(.header-006) :before, :where(.header-006) ::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+:where(.header-006) ::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.header-006, :where(.header-006) :host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}
+:where(.header-006) a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}
+:where(.header-006) :-moz-focusring{outline:auto}
+:where(.header-006) ul{list-style:none}
+:where(.header-006) img, :where(.header-006) svg{vertical-align:middle;display:block}
+:where(.header-006) img{max-width:100%;height:auto}
+:where(.header-006) button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+:where(.header-006) ::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+:where(.header-006) ::file-selector-button{margin-inline-end:4px}
+:where(.header-006) ::placeholder{opacity:1}
+@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){
+:where(.header-006) ::placeholder{color:currentColor}
+@supports (color:color-mix(in lab, red, red)){
+:where(.header-006) ::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}
+}
+}
+:where(.header-006) ::-webkit-search-decoration{-webkit-appearance:none}
+:where(.header-006) ::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}
+:where(.header-006) ::-webkit-datetime-edit{display:inline-flex}
+:where(.header-006) ::-webkit-datetime-edit-fields-wrapper{padding:0}
+:where(.header-006) ::-webkit-datetime-edit{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-year-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-month-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-day-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-hour-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-minute-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-second-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-millisecond-field{padding-block:0}
+:where(.header-006) ::-webkit-datetime-edit-meridiem-field{padding-block:0}
+:where(.header-006) ::-webkit-calendar-picker-indicator{line-height:1}
+:where(.header-006) :-moz-ui-invalid{box-shadow:none}
+:where(.header-006) button{appearance:button}
+:where(.header-006) ::file-selector-button{appearance:button}
+:where(.header-006) ::-webkit-inner-spin-button{height:auto}
+:where(.header-006) ::-webkit-outer-spin-button{height:auto}
+:where(.header-006) [hidden]:where(:not([hidden=until-found])){display:none!important}
+}
+@font-face{font-display:swap;font-family:Geist;font-style:normal;font-weight:100 900;src:url(assets/Geist-Variable.woff2)format("woff2")}
+@font-face{font-display:swap;font-family:Geist;font-style:italic;font-weight:100 900;src:url(assets/Geist-Italic-Variable.woff2)format("woff2")}
+.header-006{--navy:var(--c-dark);--red:var(--c-accent);--bone:var(--c-light);--white:var(--c-light-2);--shell:min(1360px, calc(100vw - 128px));--header-height:86px}
+:where(.header-006) *{box-sizing:border-box}
+.header-006{background:var(--navy);color-scheme:light;scroll-behavior:smooth}
+:where(.header-006) *, :where(.header-006) :before, :where(.header-006) :after, .header-006, :where(.header-006) button, :where(.header-006) a, :where(.header-006) span, :where(.header-006) div, :where(.header-006) header, :where(.header-006) nav{font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+.header-006{background:var(--bone);color:var(--navy);margin:0;font-size:17px;line-height:1.55;overflow-x:hidden;font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+:where(.header-006) button, :where(.header-006) a{-webkit-tap-highlight-color:transparent}
+:where(.header-006) a{color:inherit;text-decoration:none}
+:where(.header-006) img{max-width:100%;display:block}
+:where(.header-006) button{font-size:inherit}
+:where(.header-006) :focus-visible{outline-offset:4px;outline:3px solid var(--c-accent-2)}
+:where(.header-006) ::selection{background:var(--red);color:var(--white)}
+@keyframes header-006--p2PillShine{0%{opacity:1;left:-60%}to{opacity:0;left:130%}}
+@media (max-width:1120px){
+.header-006{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.header-006{--header-height:72px;--shell:calc(100vw - 36px)}
+.header-006{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.header-006) *, :where(.header-006) :before, :where(.header-006) :after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+:where(.header-006) *, :where(.header-006) :before, :where(.header-006) :after, .header-006, :where(.header-006) button, :where(.header-006) a, :where(.header-006) span, :where(.header-006) div, :where(.header-006) header, :where(.header-006) nav{font-family:Geist,sans-serif!important}
+.header-006{font-size:18px;line-height:1.65}
+:where(.header-006) :is(body:has(.p3-about-hero) .header-006__site-header:not([data-scrolled]) .navLink,body:has(.p3-about-hero) .header-006__site-header:not([data-scrolled]) .searchTrigger,body:has(.p3-about-hero) .header-006__site-header:not([data-scrolled]) .menuButton){color:var(--navy)!important}
+@media (max-width:1199px){
+.header-006{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.header-006{--shell:calc(100vw - 40px)}
+.header-006{font-size:17px}
+}
+@media (max-width:380px){
+.header-006{--shell:calc(100vw - 36px)}
+}
+@keyframes header-006--marquee{0%{transform:translate(0)}to{transform:translate(-50%)}}
+@keyframes header-006--p3RecognitionMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+@keyframes header-006--p3PartnerMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+.header-006{font-size:clamp(16px,.9rem + .4vw,18px)!important;line-height:1.62!important}
+.header-006__phase3header-module-xjdtmg-header{color:var(--white);z-index:80;transition:background-color .22s,box-shadow .22s;position:fixed;top:0;left:0;right:0}
+.header-006__phase3header-module-xjdtmg-inner{height:var(--header-height);width:var(--shell);border-bottom:1px solid color-mix(in srgb, var(--c-light-2) 27.8%, transparent);justify-content:space-between;align-items:center;margin:auto;display:flex}
+.header-006__phase3header-module-xjdtmg-brand{flex:none}
+.header-006__phase3header-module-xjdtmg-brand img{width:88px;height:56px}
+.header-006__phase3header-module-xjdtmg-desktopnav{height:auto;position:absolute;left:50%;transform:translate(-50%)}
+.header-006__phase3header-module-xjdtmg-desktoplist{align-items:center;gap:clamp(14px,1.2vw,24px);height:100%;margin:0;padding:0;list-style:none;display:flex}
+.header-006__phase3header-module-xjdtmg-navlink{color:var(--white);cursor:pointer;letter-spacing:.02em;white-space:nowrap;background:0 0;border:0;align-items:center;gap:6px;height:100%;min-height:44px;padding:0 2px;font-size:1rem;display:inline-flex;position:relative}
+.header-006__phase3header-module-xjdtmg-navlink:after{background:var(--red);content:"";transform-origin:0;width:100%;height:2px;transition:transform .18s;position:absolute;bottom:-1px;left:0;transform:scaleX(0)}
+.header-006__phase3header-module-xjdtmg-navlink:hover:after{transform:scaleX(1)}
+.header-006__phase3header-module-xjdtmg-contact{background:var(--red);border:1px solid var(--red);color:var(--white);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;flex-shrink:0;justify-content:center;align-items:center;gap:16px;min-height:46px;padding:12px 16px;font-size:.84rem;font-weight:600;display:inline-flex}
+.header-006__phase3header-module-xjdtmg-contact:hover{background:0 0}
+.header-006__phase3header-module-xjdtmg-inner>.header-006__phase3header-module-xjdtmg-contact{margin-left:24px}
+.header-006__phase3header-module-xjdtmg-menubutton{color:var(--white);background:0 0;border:0;min-width:44px;min-height:44px;padding:8px;display:none}
+@media (max-width:1199px){
+.header-006__phase3header-module-xjdtmg-desktopnav, .header-006__phase3header-module-xjdtmg-inner>.header-006__phase3header-module-xjdtmg-contact{display:none}
+.header-006__phase3header-module-xjdtmg-menubutton{margin-left:auto;display:flex}
+}
+@media (max-width:760px){
+.header-006__phase3header-module-xjdtmg-inner{width:var(--shell)}
+.header-006__phase3header-module-xjdtmg-brand img{width:94px;height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+.header-006__phase3header-module-xjdtmg-header, .header-006__phase3header-module-xjdtmg-navlink:after{transition:none}
+}
+.header-006__site-header{color:var(--white);z-index:80;transition:background-color .22s,box-shadow .22s;position:fixed;top:0;left:0;right:0}
+.header-006:has(.p3-about-hero) .header-006__site-header:not([data-scrolled]){color:var(--navy)}
+:where(.header-006) [id]{scroll-margin-top:calc(var(--header-height) + 24px)}

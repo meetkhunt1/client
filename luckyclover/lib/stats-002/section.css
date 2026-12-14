@@ -1,0 +1,136 @@
+/* stats-002  ·  stats  ·  our library code (design from group-delta-home, section 5)
+   Rebrand: override the tokens below on .stats-002. Classes: .stats-002__*. */
+.stats-002{
+  --c-accent: #ce1d2b;
+  --c-accent-2: #ec2633;
+  --c-accent-3: #b4232f;
+  --c-dark: #171729;
+  --c-gray: #60616b;
+  --c-light: #f5f4ef;
+  --c-light-2: #ffffff;
+  --f-alt: Geist,sans-serif;
+  --f-body: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  display:block;
+  isolation:isolate;   /* z-index:-1 layers (video backgrounds) stay above the section background, as on the original page */
+}
+@layer theme{
+.stats-002, :where(.stats-002) :host{--font-sans:var(--f-body);--default-font-family:var(--font-sans)}
+}
+@layer base{
+:where(.stats-002) *, :where(.stats-002) :after, :where(.stats-002) :before, :where(.stats-002) ::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+:where(.stats-002) ::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.stats-002, :where(.stats-002) :host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}
+:where(.stats-002) strong{font-weight:bolder}
+:where(.stats-002) :-moz-focusring{outline:auto}
+:where(.stats-002) ::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+:where(.stats-002) ::file-selector-button{margin-inline-end:4px}
+:where(.stats-002) ::placeholder{opacity:1}
+@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){
+:where(.stats-002) ::placeholder{color:currentColor}
+@supports (color:color-mix(in lab, red, red)){
+:where(.stats-002) ::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}
+}
+}
+:where(.stats-002) ::-webkit-search-decoration{-webkit-appearance:none}
+:where(.stats-002) ::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}
+:where(.stats-002) ::-webkit-datetime-edit{display:inline-flex}
+:where(.stats-002) ::-webkit-datetime-edit-fields-wrapper{padding:0}
+:where(.stats-002) ::-webkit-datetime-edit{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-year-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-month-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-day-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-hour-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-minute-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-second-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-millisecond-field{padding-block:0}
+:where(.stats-002) ::-webkit-datetime-edit-meridiem-field{padding-block:0}
+:where(.stats-002) ::-webkit-calendar-picker-indicator{line-height:1}
+:where(.stats-002) :-moz-ui-invalid{box-shadow:none}
+:where(.stats-002) ::file-selector-button{appearance:button}
+:where(.stats-002) ::-webkit-inner-spin-button{height:auto}
+:where(.stats-002) ::-webkit-outer-spin-button{height:auto}
+:where(.stats-002) [hidden]:where(:not([hidden=until-found])){display:none!important}
+}
+@font-face{font-display:swap;font-family:Geist;font-style:normal;font-weight:100 900;src:url(assets/Geist-Variable.woff2)format("woff2")}
+@font-face{font-display:swap;font-family:Geist;font-style:italic;font-weight:100 900;src:url(assets/Geist-Italic-Variable.woff2)format("woff2")}
+.stats-002{--navy:var(--c-dark);--red:var(--c-accent);--red-brand:var(--c-accent-2);--bone:var(--c-light);--white:var(--c-light-2);--muted:var(--c-gray);--line:color-mix(in srgb, var(--c-dark) 18%, transparent);--shell:min(1360px, calc(100vw - 128px));--header-height:86px}
+:where(.stats-002) *{box-sizing:border-box}
+.stats-002{background:var(--navy);color-scheme:light;scroll-behavior:smooth}
+:where(.stats-002) *, :where(.stats-002) :before, :where(.stats-002) :after, .stats-002, :where(.stats-002) p, :where(.stats-002) span, :where(.stats-002) div, :where(.stats-002) section{font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+.stats-002{background:var(--bone);color:var(--navy);margin:0;font-size:17px;line-height:1.55;overflow-x:hidden;font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+:where(.stats-002) p{margin-top:0}
+:where(.stats-002) :focus-visible{outline-offset:4px;outline:3px solid var(--c-accent-3)}
+:where(.stats-002) ::selection{background:var(--red);color:var(--white)}
+@keyframes stats-002--p2PillShine{0%{opacity:1;left:-60%}to{opacity:0;left:130%}}
+@media (max-width:1120px){
+.stats-002{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.stats-002{--header-height:72px;--shell:calc(100vw - 36px)}
+.stats-002{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.stats-002) *, :where(.stats-002) :before, :where(.stats-002) :after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+:where(.stats-002) *, :where(.stats-002) :before, :where(.stats-002) :after, .stats-002, :where(.stats-002) p, :where(.stats-002) span, :where(.stats-002) div, :where(.stats-002) section{font-family:Geist,sans-serif!important}
+.stats-002{font-size:18px;line-height:1.65}
+:where(.stats-002) :is(body:has(.p3-about-hero) .site-header:not([data-scrolled]) .navLink,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .searchTrigger,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .menuButton){color:var(--navy)!important}
+:where(.stats-002) main{overflow:clip}
+@media (max-width:1199px){
+.stats-002{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.stats-002{--shell:calc(100vw - 40px)}
+.stats-002{font-size:17px}
+}
+@media (max-width:380px){
+.stats-002{--shell:calc(100vw - 36px)}
+}
+@keyframes stats-002--marquee{0%{transform:translate(0)}to{transform:translate(-50%)}}
+@keyframes stats-002--p3RecognitionMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+@keyframes stats-002--p3PartnerMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+.stats-002, :where(.stats-002) p, :where(.stats-002) section p:not(.stats-002__p2-kicker):not(.p2-breadcrumbs *):not(.site-footer *), :where(.stats-002) [data-phase2-page] p:not(.stats-002__p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:clamp(16px,.9rem + .4vw,18px)!important;line-height:1.62!important}
+:where(.stats-002) section, :where(.stats-002) [data-phase2-section], :where(.stats-002) [data-phase2-page]>section{padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+:where(.stats-002) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.stats-002) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.stats-002) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p2-sustainability-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:80px!important;padding-bottom:80px!important}
+@media (max-width:768px){
+:where(.stats-002) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.stats-002) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.stats-002) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.stats-002) main section:not(.p3-ports-hero):not(.p2-interior-hero) p:not(.stats-002__p2-kicker):not(.p2-text-link span), :where(.stats-002) [data-phase2-page]:not([data-phase2-page=home]) p:not(.stats-002__p2-kicker):not(.p2-text-link span){font-size:16px!important;line-height:1.7!important}
+.stats-002__p2-shell{width:var(--shell);margin-left:auto;margin-right:auto}
+.stats-002__p2-kicker{color:var(--red);letter-spacing:.16em;text-transform:uppercase;margin-bottom:24px;font-size:.72rem;font-weight:600}
+.stats-002__p2-kicker:after{content:"";background:currentColor;width:44px;height:2px;margin-top:14px;display:block}
+.stats-002__p2-at-glance{background:var(--white);padding:80px 0}
+.stats-002__p2-stat-grid{border-top:1px solid var(--line);grid-template-columns:repeat(3,1fr);margin-top:44px;display:grid}
+.stats-002__p2-stat-grid>div{border-right:1px solid var(--line);min-height:150px;padding:28px 36px 20px 0;display:grid}
+.stats-002__p2-stat-grid>div+div{padding-left:36px}
+.stats-002__p2-stat-grid>div:last-child{border-right:0}
+.stats-002__p2-stat-grid strong{color:var(--red);letter-spacing:-.05em;font-family:var(--f-alt);font-size:clamp(2.6rem,4.6vw,5rem);font-weight:400;line-height:1}
+.stats-002__p2-stat-grid span{color:var(--muted);text-transform:uppercase;margin-top:18px;font-size:.82rem}
+@media (max-width:760px){
+.stats-002__p2-at-glance{padding:74px 0}
+.stats-002__p2-stat-grid{grid-template-columns:1fr}
+.stats-002__p2-stat-grid>div, .stats-002__p2-stat-grid>div+div{border-bottom:1px solid var(--line);border-right:0;min-height:120px;padding:24px 0}
+.stats-002__p2-stat-grid strong{font-size:3.5rem}
+}
+:where(.stats-002) [id]{scroll-margin-top:calc(var(--header-height) + 24px)}
+.stats-002__p2-kicker{letter-spacing:.14em;margin-bottom:22px;font-size:.76rem;line-height:1.35}
+.stats-002__p2-stat-grid strong{color:var(--red-brand)}
+@media (max-width:760px){
+.stats-002__p2-kicker{margin-bottom:18px;font-size:.75rem}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.stats-002) [data-phase2-section]{opacity:1!important;transform:none!important}
+}
+:where(.stats-002) [data-phase2-page=about] section p:not(.stats-002__p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:18px;line-height:1.65}
+main .stats-002__p2-kicker, [data-phase2-page]:not([data-phase2-page=home]) .stats-002__p2-kicker{letter-spacing:.1em!important;text-transform:uppercase!important;margin-bottom:14px!important;font-size:13px!important;font-weight:700!important;line-height:1.4!important}
+:where(.stats-002) [data-phase2-page=delta-ports] [data-phase2-section], :where(.stats-002) [data-phase2-page=services] [data-phase2-section], :where(.stats-002) [data-phase2-page=sustainability] [data-phase2-section], :where(.stats-002) [data-phase2-page=legal] [data-phase2-section]{scroll-margin-top:calc(var(--header-height) + 68px)}
+:where(.stats-002) [data-phase2-page=home]>section:not(.p2-home-hero){margin-top:0!important;margin-bottom:0!important;padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+@media (max-width:760px){
+:where(.stats-002) [data-phase2-page=home]>section:not(.p2-home-hero){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.stats-002) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:64px!important;padding-bottom:64px!important}
+@media (max-width:768px){
+:where(.stats-002) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:48px!important;padding-bottom:48px!important}
+}
+:where(.stats-002) [data-phase2-page=tech-delta], :where(.stats-002) [data-phase2-page=worldwide-automotive]{color:var(--c-dark);background:var(--c-light)}
+:where(.stats-002) [data-phase2-page=odc]{--odc-ink:var(--c-dark);--odc-bg:var(--c-light);background:var(--odc-bg);color:var(--odc-ink)}
