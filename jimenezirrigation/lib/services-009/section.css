@@ -1,0 +1,181 @@
+/* services-009  ·  services  ·  our library code (design from group-delta-home, section 4)
+   Rebrand: override the tokens below on .services-009. Classes: .services-009__*. */
+.services-009{
+  --c-accent: #ce1d2b;
+  --c-accent-2: #b4232f;
+  --c-dark: #171729;
+  --c-gray: #60616b;
+  --c-light: #f5f4ef;
+  --c-light-2: #ffffff;
+  --f-body: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --f-heading: Geist,sans-serif;
+  display:block;
+  isolation:isolate;   /* z-index:-1 layers (video backgrounds) stay above the section background, as on the original page */
+}
+@layer theme{
+.services-009, :where(.services-009) :host{--font-sans:var(--f-body);--default-font-family:var(--font-sans)}
+}
+@layer base{
+:where(.services-009) *, :where(.services-009) :after, :where(.services-009) :before, :where(.services-009) ::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+:where(.services-009) ::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.services-009, :where(.services-009) :host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}
+:where(.services-009) h2{font-size:inherit;font-weight:inherit}
+:where(.services-009) a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}
+:where(.services-009) strong{font-weight:bolder}
+:where(.services-009) small{font-size:80%}
+:where(.services-009) :-moz-focusring{outline:auto}
+:where(.services-009) img, :where(.services-009) svg{vertical-align:middle;display:block}
+:where(.services-009) img{max-width:100%;height:auto}
+:where(.services-009) ::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+:where(.services-009) ::file-selector-button{margin-inline-end:4px}
+:where(.services-009) ::placeholder{opacity:1}
+@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){
+:where(.services-009) ::placeholder{color:currentColor}
+@supports (color:color-mix(in lab, red, red)){
+:where(.services-009) ::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}
+}
+}
+:where(.services-009) ::-webkit-search-decoration{-webkit-appearance:none}
+:where(.services-009) ::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}
+:where(.services-009) ::-webkit-datetime-edit{display:inline-flex}
+:where(.services-009) ::-webkit-datetime-edit-fields-wrapper{padding:0}
+:where(.services-009) ::-webkit-datetime-edit{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-year-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-month-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-day-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-hour-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-minute-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-second-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-millisecond-field{padding-block:0}
+:where(.services-009) ::-webkit-datetime-edit-meridiem-field{padding-block:0}
+:where(.services-009) ::-webkit-calendar-picker-indicator{line-height:1}
+:where(.services-009) :-moz-ui-invalid{box-shadow:none}
+:where(.services-009) ::file-selector-button{appearance:button}
+:where(.services-009) ::-webkit-inner-spin-button{height:auto}
+:where(.services-009) ::-webkit-outer-spin-button{height:auto}
+:where(.services-009) [hidden]:where(:not([hidden=until-found])){display:none!important}
+}
+@font-face{font-display:swap;font-family:Geist;font-style:normal;font-weight:100 900;src:url(assets/Geist-Variable.woff2)format("woff2")}
+@font-face{font-display:swap;font-family:Geist;font-style:italic;font-weight:100 900;src:url(assets/Geist-Italic-Variable.woff2)format("woff2")}
+.services-009{--navy:var(--c-dark);--red:var(--c-accent);--bone:var(--c-light);--white:var(--c-light-2);--muted:var(--c-gray);--line:color-mix(in srgb, var(--c-dark) 18%, transparent);--shell:min(1360px, calc(100vw - 128px));--header-height:86px}
+:where(.services-009) *{box-sizing:border-box}
+.services-009{background:var(--navy);color-scheme:light;scroll-behavior:smooth}
+:where(.services-009) *, :where(.services-009) :before, :where(.services-009) :after, .services-009, :where(.services-009) h2, :where(.services-009) p, :where(.services-009) a, :where(.services-009) span, :where(.services-009) div, :where(.services-009) section{font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+.services-009{background:var(--bone);color:var(--navy);margin:0;font-size:17px;line-height:1.55;overflow-x:hidden;font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+:where(.services-009) a{-webkit-tap-highlight-color:transparent}
+:where(.services-009) a{color:inherit;text-decoration:none}
+:where(.services-009) img{max-width:100%;display:block}
+:where(.services-009) h2, :where(.services-009) p{margin-top:0}
+:where(.services-009) h2{letter-spacing:-.045em;font-family:var(--f-heading);font-size:80px;font-weight:400;line-height:1.02}
+:where(.services-009) :focus-visible{outline-offset:4px;outline:3px solid var(--c-accent-2)}
+:where(.services-009) ::selection{background:var(--red);color:var(--white)}
+@keyframes services-009--p2PillShine{0%{opacity:1;left:-60%}to{opacity:0;left:130%}}
+@media (max-width:1120px){
+.services-009{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.services-009{--header-height:72px;--shell:calc(100vw - 36px)}
+.services-009{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.services-009) *, :where(.services-009) :before, :where(.services-009) :after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+.services-009{--p3-section:clamp(88px, 9vw, 132px);--p3-reading:68ch}
+:where(.services-009) *, :where(.services-009) :before, :where(.services-009) :after, .services-009, :where(.services-009) h2, :where(.services-009) p, :where(.services-009) a, :where(.services-009) span, :where(.services-009) div, :where(.services-009) section{font-family:Geist,sans-serif!important}
+.services-009{font-size:18px;line-height:1.65}
+:where(.services-009) :is(body:has(.p3-about-hero) .site-header:not([data-scrolled]) .navLink,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .searchTrigger,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .menuButton){color:var(--navy)!important}
+:where(.services-009) main{overflow:clip}
+@media (max-width:1199px){
+.services-009{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.services-009{--shell:calc(100vw - 40px)}
+.services-009{font-size:17px}
+}
+@media (max-width:380px){
+.services-009{--shell:calc(100vw - 36px)}
+}
+@keyframes services-009--marquee{0%{transform:translate(0)}to{transform:translate(-50%)}}
+@keyframes services-009--p3RecognitionMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+@keyframes services-009--p3PartnerMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+:where(.services-009) h2, :where(.services-009) section h2, .services-009__p2-section-heading h2, .services-009__p2-section-heading-split h2, :where(.services-009) [data-phase2-page] h2{font-size:clamp(30px,3.4vw,48px)!important;line-height:1.12!important}
+.services-009, :where(.services-009) p, :where(.services-009) section p:not(.services-009__p2-kicker):not(.p2-breadcrumbs *):not(.site-footer *), .services-009__p2-section-heading>p:not(.services-009__p2-kicker), :where(.services-009) [data-phase2-page] p:not(.services-009__p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:clamp(16px,.9rem + .4vw,18px)!important;line-height:1.62!important}
+.services-009{--p3-section:clamp(64px, 6vw, 108px)}
+:where(.services-009) section, :where(.services-009) [data-phase2-section], :where(.services-009) [data-phase2-page]>section{padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+:where(.services-009) h2, .services-009__p2-section-heading h2, .services-009__p2-section-heading-split h2{margin-bottom:16px!important}
+:where(.services-009) h2+p, .services-009__p2-section-heading h2+p, .services-009__p2-section-heading-split>div>h2+p, .services-009__p2-section-heading-split h2+p{margin-top:16px!important}
+:where(.services-009) p+a[class*=btn], :where(.services-009) p~a[class*=btn], :where(.services-009) p+a[class*=button], :where(.services-009) p~a[class*=button], :where(.services-009) section p+a, :where(.services-009) section p~a:not([class*=link]):not([href^=mailto\:]){margin-top:36px!important}
+:where(.services-009) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p2-sustainability-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:80px!important;padding-bottom:80px!important}
+@media (max-width:768px){
+:where(.services-009) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.services-009) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band) h2, :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) h2{letter-spacing:-.02em!important;margin-bottom:18px!important;font-size:clamp(2.2rem,3.4vw,3rem)!important;font-weight:400!important;line-height:1.18!important}
+:where(.services-009) main section:not(.p3-ports-hero):not(.p2-interior-hero) p:not(.services-009__p2-kicker):not(.p2-text-link span), :where(.services-009) [data-phase2-page]:not([data-phase2-page=home]) p:not(.services-009__p2-kicker):not(.p2-text-link span){font-size:16px!important;line-height:1.7!important}
+.services-009__p2-shell{width:var(--shell);margin-left:auto;margin-right:auto}
+.services-009__p2-kicker{color:var(--red);letter-spacing:.16em;text-transform:uppercase;margin-bottom:24px;font-size:.72rem;font-weight:600}
+.services-009__p2-kicker:after{content:"";background:currentColor;width:44px;height:2px;margin-top:14px;display:block}
+.services-009__source-image{position:relative;overflow:hidden}
+.services-009__source-image img{object-fit:cover;width:100%;height:100%}
+.services-009__p2-section-heading{max-width:100%!important}
+.services-009__p2-section-heading p{text-align:left}
+.services-009__p2-section-heading h2{margin-bottom:28px;font-size:clamp(3rem,4.7vw,5.5rem)}
+.services-009__p2-section-heading>p:not(.services-009__p2-kicker){color:var(--muted);font-size:1.08rem}
+.services-009__p2-section-heading-split{grid-template-columns:1fr 1fr;justify-content:space-between;align-items:end;gap:40px;max-width:none;display:grid}
+.services-009__p2-section-heading-split>p{text-align:left;max-width:500px;margin-bottom:0}
+.services-009__p2-business-index{padding-top:28px;padding-bottom:80px}
+.services-009__p2-business-list{border-top:1px solid var(--line);margin-top:72px}
+.services-009__p2-business-row{border-bottom:1px solid var(--line);grid-template-columns:40px 40px 1fr 260px 28px;align-items:center;gap:16px;min-height:70px;padding:12px 10px;transition:background .18s,color .18s;display:grid}
+.services-009__p2-business-row:hover{background:var(--white);color:var(--red)}
+.services-009__p2-business-number{color:var(--red);font-family:var(--f-heading);font-size:.78rem}
+.services-009__p2-business-name{align-items:center;gap:20px;display:flex}
+.services-009__p2-business-name strong{letter-spacing:0;font-family:var(--f-heading);font-size:18px;font-weight:500}
+.services-009__p2-business-name small{color:var(--muted);text-transform:uppercase;margin-top:0;font-size:.8rem}
+.services-009__p2-business-thumb{height:74px}
+@media (max-width:1120px){
+.services-009__p2-business-row{grid-template-columns:40px 40px 1fr 260px 28px}
+}
+@media (max-width:760px){
+.services-009__p2-section-heading-split{grid-template-columns:1fr}
+.services-009__p2-section-heading h2{font-size:3rem}
+.services-009__p2-section-heading-split{gap:20px}
+.services-009__p2-business-index{padding-bottom:78px}
+.services-009__p2-business-list{margin-top:44px}
+.services-009__p2-business-row{grid-template-columns:28px 1fr 24px;gap:12px;min-height:90px;padding:12px 0}
+.services-009__p2-business-row>svg:first-of-type, .services-009__p2-business-row .services-009__p2-business-thumb{display:none}
+.services-009__p2-business-name strong{font-size:1.2rem}
+.services-009__p2-business-name{flex-direction:column;align-items:flex-start;gap:4px}
+.services-009__p2-business-name small{margin-top:0}
+}
+:where(.services-009) [id]{scroll-margin-top:calc(var(--header-height) + 24px)}
+.services-009__p2-kicker{letter-spacing:.14em;margin-bottom:22px;font-size:.76rem;line-height:1.35}
+.services-009__p2-section-heading{max-width:100%!important}
+.services-009__p2-section-heading h2{text-wrap:balance;font-size:clamp(2.75rem,4.35vw,5rem)}
+.services-009__p2-section-heading>p:not(.services-009__p2-kicker){max-width:var(--p3-reading);font-size:1.08rem;line-height:1.7}
+.services-009__p2-business-index{padding-bottom:var(--p3-section)}
+@media (max-width:760px){
+.services-009__p2-kicker{margin-bottom:18px;font-size:.75rem}
+.services-009__p2-section-heading h2{font-size:clamp(2.45rem,11vw,3.35rem)}
+.services-009__p2-section-heading-split{gap:18px}
+}
+:where(.services-009) [data-phase2-page=vision-mission]{--p3-section:80px}
+@media (prefers-reduced-motion:reduce){
+:where(.services-009) [data-phase2-section]{opacity:1!important;transform:none!important}
+}
+:where(.services-009) [data-phase2-page=about] section h2{letter-spacing:-.02em;font-size:80px;line-height:1.08}
+:where(.services-009) [data-phase2-page=about] section p:not(.services-009__p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:18px;line-height:1.65}
+@media (max-width:900px){
+:where(.services-009) [data-phase2-page=about] section h2{font-size:clamp(2.4rem,8vw,48px)}
+}
+main .services-009__p2-kicker, [data-phase2-page]:not([data-phase2-page=home]) .services-009__p2-kicker{letter-spacing:.1em!important;text-transform:uppercase!important;margin-bottom:14px!important;font-size:13px!important;font-weight:700!important;line-height:1.4!important}
+:where(.services-009) [data-phase2-page=delta-ports] [data-phase2-section], :where(.services-009) [data-phase2-page=services] [data-phase2-section], :where(.services-009) [data-phase2-page=sustainability] [data-phase2-section], :where(.services-009) [data-phase2-page=legal] [data-phase2-section]{scroll-margin-top:calc(var(--header-height) + 68px)}
+:where(.services-009) [data-phase2-page=home]>section:not(.p2-home-hero){margin-top:0!important;margin-bottom:0!important;padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+@media (max-width:760px){
+:where(.services-009) [data-phase2-page=home]>section:not(.p2-home-hero){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.services-009) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:64px!important;padding-bottom:64px!important}
+@media (max-width:768px){
+:where(.services-009) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:48px!important;padding-bottom:48px!important}
+}
+:where(.services-009) [data-phase2-page=tech-delta], :where(.services-009) [data-phase2-page=worldwide-automotive]{color:var(--c-dark);background:var(--c-light)}
+:where(.services-009) [data-phase2-page=odc]{--odc-ink:var(--c-dark);--odc-bg:var(--c-light);background:var(--odc-bg);color:var(--odc-ink)}
+:where(.services-009) [data-phase2-page=odc] h2{color:var(--odc-ink);letter-spacing:-.03em;font-family:inherit;font-weight:400}

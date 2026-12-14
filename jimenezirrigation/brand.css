@@ -1,0 +1,24 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-006, .hero-007, .stats-002, .about-007, .services-009, .features-006, .testimonials-007, .banner-002, .footer-007 {
+  --c-accent: #0b6e99;
+  --c-accent-2: #5cc3ef;
+  --c-accent-3: #0b6e99;
+  --c-dark: #0e2230;
+  --c-light: #f3f7f8;
+  --c-light-2: #ffffff;
+}
+.features-006 {
+  --c-accent-2: #0b6e99;
+}
+.services-009 {
+  --c-light: #ffffff;
+}
+/* Page adjustments (see redesign.json) */
+/* Group Delta is the only source page: square-ish buttons, navy + one accent, Geist headings. */
+.header-006 .header-006__site-header{background:#fff!important;box-shadow:0 1px 0 rgba(0,0,0,.08)}.header-006 .header-006__phase3header-module-xjdtmg-navlink{color:var(--c-dark)!important}.header-006 .header-006__phase3header-module-xjdtmg-brand img{height:56px;width:auto}@media (max-width:767px){.header-006 .header-006__phase3header-module-xjdtmg-brand img{height:44px}.header-006 .header-006__phase3header-module-xjdtmg-menubutton{display:none!important}.header-006 .header-006__phase3header-module-xjdtmg-contact{display:inline-flex!important;margin-left:auto}}
+.hero-007 .hero-007__p2-hero-chapters,.hero-007 .hero-007__p2-video-toggle{display:none!important}
+.banner-002 .banner-002__p2-feature{background-attachment:scroll!important}
+.hero-007 .hero-007__p2-kicker{color:#fff!important}.banner-002 .banner-002__p2-kicker,.footer-007 .footer-007__p2-kicker{color:var(--c-accent-2)!important}
+.footer-007 .footer-007__footer-cta-in{padding-block:48px!important}
+@media (max-width:767px){.header-006 .header-006__phase3header-module-xjdtmg-brand img{height:40px!important}.header-006 .header-006__phase3header-module-xjdtmg-contact{padding:9px 14px!important}}
+.footer-007 .footer-007__footer-logo-link img{height:64px;width:auto;background:#fff;padding:6px 10px}
