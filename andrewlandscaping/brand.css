@@ -1,0 +1,19 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-002, .hero-003, .about-004, .services-005, .projects-002, .features-002, .cta-002, .footer-003 {
+  --c-accent: #24692b;
+  --c-accent-2: #18221a;
+  --c-light-2: #f1f5ee;
+  --c-light-3: #f8faf6;
+}
+/* Page adjustments (see redesign.json) */
+/* Adeco is sharp: square buttons and cards everywhere. */
+.hero-003 .hero-003__hero-bg,.features-002 .features-002__feature-shape,.footer-003 .footer-003__footer-shape,.header-002 .header-002__navbar-support-image{filter:hue-rotate(124deg) saturate(.9) brightness(.72)}
+.cta-002 .cta-002__cta-home-background{background-image:linear-gradient(color-mix(in srgb, var(--c-dark-3) 45%, transparent),color-mix(in srgb, var(--c-dark-3) 45%, transparent)),url(img/front-yard-beds-closer.webp);background-attachment:scroll,scroll}
+.about-004 .about-004__about-stat-cover.about-004__cover-1{background-image:linear-gradient(color-mix(in srgb, var(--c-dark-3) 45%, transparent),color-mix(in srgb, var(--c-dark-3) 45%, transparent)),url(img/overgrown-brush-before.webp)}.about-004 .about-004__about-stat-cover.about-004__cover-2{background-image:linear-gradient(color-mix(in srgb, var(--c-dark-3) 45%, transparent),color-mix(in srgb, var(--c-dark-3) 45%, transparent)),url(img/cleared-yard-after.webp)}
+.footer-003 .footer-003__footer-tagline-highlight{color:color-mix(in srgb, #24692b 45%, #fff)}
+.services-005 .services-005__service-home-item{position:relative;bottom:auto;margin-bottom:2rem}.services-005 .services-005__service-home-bg{background-image:linear-gradient(0deg, var(--color-secondary) 21%, color-mix(in srgb, var(--c-light) 0%, transparent) 86%), linear-gradient(to bottom, #0006,#0006), url(img/striped-lawn-edged-bed.webp);position:absolute}
+.services-005 .services-005__service-home-list{gap:0}.services-005 .services-005__service-home-wrap.w-dyn-list{padding-bottom:0}.services-005 .services-005__service-home-card{transform:none!important;translate:none!important;scale:none!important;top:0!important}@media (min-width:992px){.services-005 .services-005__service-home-list{padding-top:320px}}
+.projects-002 .projects-002__project-card-content{padding-top:110px}
+.header-002 .header-002__navbar-wrap{top:0}.header-002 .header-002__image-logo{height:58px;width:auto}@media (max-width:767px){.header-002 .header-002__image-logo{height:44px;max-width:52vw;object-fit:contain}}
+.hero-003 h1 [style*="overflow: clip"],.hero-003 h1 [style*="overflow:clip"]{padding-bottom:.22em!important;margin-bottom:-.22em!important}@media (min-width:992px){.hero-003 .hero-003__hero-title{max-width:56rem}.hero-003 .hero-003__heading-content{font-size:6rem}}
+.header-002 .header-002__image-logo{height:64px}.header-002 .header-002__navbar-link-logo{padding-block:4px}@media (max-width:767px){.header-002 .header-002__image-logo{height:46px}}
