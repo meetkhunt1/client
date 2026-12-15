@@ -1,0 +1,21 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-003, .hero-004, .services-006, .process-003, .faq-002, .contact-001, .footer-004 {
+  --c-accent: #2f7d12;
+  --c-accent-2: #16201a;
+  --c-light-2: #f2f6ee;
+  --c-light-3: #e4eddc;
+  --c-light-5: #e4eddc;
+}
+.faq-002 {
+  --c-light-2: #ffffff;
+}
+/* Page adjustments (see redesign.json) */
+/* Aldmere is the only source page: pill buttons, 0 card radius, one sans family. */
+.header-003 .header-003__navbar{background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06)}.header-003 .header-003__navbar-link{color:var(--c-accent-2)}.header-003 .header-003__navbar-menu-button{color:var(--c-accent-2)}.header-003 .header-003__navbar-logo-image{height:60px;width:auto;max-width:none;visibility:visible!important;opacity:1!important;filter:none!important}@media (max-width:767px){.header-003 .header-003__navbar-logo-image{height:50px}}
+.hero-004 .hero-004__hero-shutters,.hero-004 .hero-004__hero-shade{display:none!important}
+.hero-004 .hero-004__hero-scrim{opacity:1!important;background:linear-gradient(0deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.5) 100%)!important}
+@media (max-width:767px){.footer-004 .footer-004__footer-contact a,.footer-004 .footer-004__footer-contact p{overflow-wrap:anywhere}}
+.hero-004 .custom-hero-proof{margin-top:1rem;color:#fff;font-size:1rem;line-height:1.5;opacity:.95}.hero-004 .custom-hero-proof a{color:#fff;text-decoration:underline}
+.contact-001 .custom-contact-proof-label{margin-top:2.5rem}.contact-001 .custom-contact-proof{margin-top:.75rem}.contact-001 .custom-contact-proof strong{color:var(--c-accent)}
+.footer-004 .footer-004__footer-wordmark{white-space:nowrap}
+.header-003 .custom-wordmark{color:var(--c-accent);font-weight:700;font-size:1.3rem;letter-spacing:-.01em;white-space:nowrap}@media (max-width:767px){.header-003 .custom-wordmark{font-size:1.1rem}}
