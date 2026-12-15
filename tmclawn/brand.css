@@ -1,0 +1,18 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.header-007, .hero-008, .about-008, .services-011, .features-008, .features-007, .contact-002, .footer-008 {
+  --c-accent: #141414;
+  --c-accent-2: #c4141c;
+  --c-dark: #141414;
+  --c-dark-2: #000000;
+  --f-body: 'Inter', sans-serif;
+}
+/* Page adjustments (see redesign.json) */
+/* MAB Production is the only source page: pill buttons with a round arrow, big light-weight statement type. */
+.hero-008 .hero-008__hero-background-video-wrapper{background:center/cover no-repeat var(--hero-img)}.hero-008 .hero-008__video-overlay-layer{background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,.38))!important;opacity:1!important}
+.hero-008 .hero-008__hero-explore{display:none}
+.footer-008 .footer-008__footer-logo-wrapper{display:none}
+@media (min-width:992px){.header-007 .header-007__navbar-menu-left,.header-007 .header-007__navbar-menu-right{gap:1.75rem}}
+.features-007 img.features-007__industries-image{aspect-ratio:521/695;object-fit:cover;height:auto;width:100%}.features-007 img.features-007__industries-image.features-007__is-absolute{aspect-ratio:460/506}
+.footer-008 .footer-008__footer-logo-link img{height:96px;width:auto}
+.header-007 .header-007__navbar-component{background:var(--c-accent)!important}.header-007 .header-007__navbar-link{color:#fff!important}.header-007 .header-007__menu-icon{color:#fff}.header-007 .header-007__menu-icon-line-top,.header-007 .header-007__menu-icon-line-middle,.header-007 .header-007__menu-icon-line-bottom,.header-007 .header-007__menu-icon-line-middle-inner{background-color:#fff!important}.header-007 .header-007__logo-img{height:64px!important;max-height:none!important;width:auto!important}@media (max-width:991px){.header-007 .header-007__navbar-menu{background:var(--c-accent)!important}}
+.header-007 img{max-height:72px;width:auto}@media (max-width:767px){.header-007 img{max-height:50px}}
