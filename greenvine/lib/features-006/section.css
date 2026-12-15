@@ -1,0 +1,164 @@
+/* features-006  ·  features  ·  our library code (design from group-delta-home, section 9)
+   Rebrand: override the tokens below on .features-006. Classes: .features-006__*. */
+.features-006{
+  --c-accent: #ce1d2b;
+  --c-accent-2: #ec2633;
+  --c-accent-3: #b4232f;
+  --c-dark: #171729;
+  --c-gray: #60616b;
+  --c-light: #f5f4ef;
+  --c-light-2: #ffffff;
+  --f-body: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --f-heading: Geist,sans-serif;
+  display:block;
+  isolation:isolate;   /* z-index:-1 layers (video backgrounds) stay above the section background, as on the original page */
+}
+@layer theme{
+.features-006, :where(.features-006) :host{--font-sans:var(--f-body);--default-font-family:var(--font-sans)}
+}
+@layer base{
+:where(.features-006) *, :where(.features-006) :after, :where(.features-006) :before, :where(.features-006) ::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+:where(.features-006) ::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.features-006, :where(.features-006) :host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}
+:where(.features-006) hr{height:0;color:inherit;border-top-width:1px}
+:where(.features-006) h2, :where(.features-006) h3{font-size:inherit;font-weight:inherit}
+:where(.features-006) strong{font-weight:bolder}
+:where(.features-006) :-moz-focusring{outline:auto}
+:where(.features-006) ::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+:where(.features-006) ::file-selector-button{margin-inline-end:4px}
+:where(.features-006) ::placeholder{opacity:1}
+@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){
+:where(.features-006) ::placeholder{color:currentColor}
+@supports (color:color-mix(in lab, red, red)){
+:where(.features-006) ::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}
+}
+}
+:where(.features-006) ::-webkit-search-decoration{-webkit-appearance:none}
+:where(.features-006) ::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}
+:where(.features-006) ::-webkit-datetime-edit{display:inline-flex}
+:where(.features-006) ::-webkit-datetime-edit-fields-wrapper{padding:0}
+:where(.features-006) ::-webkit-datetime-edit{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-year-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-month-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-day-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-hour-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-minute-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-second-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-millisecond-field{padding-block:0}
+:where(.features-006) ::-webkit-datetime-edit-meridiem-field{padding-block:0}
+:where(.features-006) ::-webkit-calendar-picker-indicator{line-height:1}
+:where(.features-006) :-moz-ui-invalid{box-shadow:none}
+:where(.features-006) ::file-selector-button{appearance:button}
+:where(.features-006) ::-webkit-inner-spin-button{height:auto}
+:where(.features-006) ::-webkit-outer-spin-button{height:auto}
+:where(.features-006) [hidden]:where(:not([hidden=until-found])){display:none!important}
+}
+@font-face{font-display:swap;font-family:Geist;font-style:normal;font-weight:100 900;src:url(assets/Geist-Variable.woff2)format("woff2")}
+@font-face{font-display:swap;font-family:Geist;font-style:italic;font-weight:100 900;src:url(assets/Geist-Italic-Variable.woff2)format("woff2")}
+.features-006{--navy:var(--c-dark);--red:var(--c-accent);--red-brand:var(--c-accent-2);--bone:var(--c-light);--white:var(--c-light-2);--muted:var(--c-gray);--line:color-mix(in srgb, var(--c-dark) 18%, transparent);--shell:min(1360px, calc(100vw - 128px));--header-height:86px}
+:where(.features-006) *{box-sizing:border-box}
+.features-006{background:var(--navy);color-scheme:light;scroll-behavior:smooth}
+:where(.features-006) *, :where(.features-006) :before, :where(.features-006) :after, .features-006, :where(.features-006) h2, :where(.features-006) h3, :where(.features-006) p, :where(.features-006) span, :where(.features-006) div, :where(.features-006) section, :where(.features-006) article{font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+.features-006{background:var(--bone);color:var(--navy);margin:0;font-size:17px;line-height:1.55;overflow-x:hidden;font-family:Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif!important}
+:where(.features-006) h2, :where(.features-006) h3, :where(.features-006) p{margin-top:0}
+:where(.features-006) h2, :where(.features-006) h3{letter-spacing:-.045em;font-family:var(--f-heading);font-size:80px;font-weight:400;line-height:1.02}
+:where(.features-006) :focus-visible{outline-offset:4px;outline:3px solid var(--c-accent-3)}
+:where(.features-006) ::selection{background:var(--red);color:var(--white)}
+@keyframes features-006--p2PillShine{0%{opacity:1;left:-60%}to{opacity:0;left:130%}}
+@media (max-width:1120px){
+.features-006{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.features-006{--header-height:72px;--shell:calc(100vw - 36px)}
+.features-006{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+:where(.features-006) *, :where(.features-006) :before, :where(.features-006) :after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+:where(.features-006) *, :where(.features-006) :before, :where(.features-006) :after, .features-006, :where(.features-006) h2, :where(.features-006) h3, :where(.features-006) p, :where(.features-006) span, :where(.features-006) div, :where(.features-006) section, :where(.features-006) article{font-family:Geist,sans-serif!important}
+.features-006{font-size:18px;line-height:1.65}
+:where(.features-006) :is(body:has(.p3-about-hero) .site-header:not([data-scrolled]) .navLink,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .searchTrigger,body:has(.p3-about-hero) .site-header:not([data-scrolled]) .menuButton){color:var(--navy)!important}
+:where(.features-006) main{overflow:clip}
+@media (max-width:1199px){
+.features-006{--shell:calc(100vw - 64px)}
+}
+@media (max-width:760px){
+.features-006{--shell:calc(100vw - 40px)}
+.features-006{font-size:17px}
+}
+@media (max-width:380px){
+.features-006{--shell:calc(100vw - 36px)}
+}
+@keyframes features-006--marquee{0%{transform:translate(0)}to{transform:translate(-50%)}}
+@keyframes features-006--p3RecognitionMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+@keyframes features-006--p3PartnerMarquee{0%{transform:translate(0%)}to{transform:translate(-50%)}}
+:where(.features-006) h2, :where(.features-006) section h2, :where(.features-006) [data-phase2-page] h2{font-size:clamp(30px,3.4vw,48px)!important;line-height:1.12!important}
+.features-006, :where(.features-006) p, :where(.features-006) section p:not(.p2-kicker):not(.p2-breadcrumbs *):not(.site-footer *), :where(.features-006) [data-phase2-page] p:not(.p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:clamp(16px,.9rem + .4vw,18px)!important;line-height:1.62!important}
+:where(.features-006) section, :where(.features-006) [data-phase2-section], :where(.features-006) [data-phase2-page]>section{padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+:where(.features-006) h2, :where(.features-006) h3{margin-bottom:16px!important}
+:where(.features-006) h2+p, :where(.features-006) h3+p{margin-top:16px!important}
+:where(.features-006) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p2-sustainability-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:80px!important;padding-bottom:80px!important}
+@media (max-width:768px){
+:where(.features-006) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.p2-news):not(.p3-ports-odc-section):not(#job-search), :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) [data-phase2-section]:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-service-item):not(.p3-business-section):not(.p2-capabilities):not(.p2-services-intro):not(.p3-career-why):not(.article-layout):not(.p3-ports-odc-section){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.features-006) main section:not(.p3-ports-hero):not(.p2-interior-hero):not(.p2-contact-band) h2, :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) h2{letter-spacing:-.02em!important;margin-bottom:18px!important;font-size:clamp(2.2rem,3.4vw,3rem)!important;font-weight:400!important;line-height:1.18!important}
+:where(.features-006) main section:not(.p3-ports-hero):not(.p2-interior-hero) h3, :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) h3{font-size:20px!important;font-weight:700!important;line-height:1.35!important}
+:where(.features-006) main section:not(.p3-ports-hero):not(.p2-interior-hero) p:not(.p2-kicker):not(.p2-text-link span), :where(.features-006) [data-phase2-page]:not([data-phase2-page=home]) p:not(.p2-kicker):not(.p2-text-link span){font-size:16px!important;line-height:1.7!important}
+.features-006__p2-shell{width:var(--shell);margin-left:auto;margin-right:auto}
+.features-006__p2-proof{padding-top:80px;padding-bottom:80px}
+.features-006__p2-why-delta{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start;gap:clamp(40px,5vw,72px);display:grid}
+.features-006__p2-why-delta-eyebrow{color:var(--red-brand);letter-spacing:.16em;text-transform:uppercase;flex-direction:column;margin:0 0 22px;font-size:.72rem;font-weight:600;display:flex}
+.features-006__p2-why-delta-rule{background:var(--red-brand);width:36px;height:2px;margin-bottom:12px;display:block}
+.features-006__p2-why-delta-title{color:var(--navy);letter-spacing:-.03em;margin:0 0 22px;font-size:clamp(2.15rem,3.6vw,3.35rem);line-height:1.12}
+.features-006__p2-why-delta-light{font-weight:400;display:block}
+.features-006__p2-why-delta-bold{font-weight:700;display:block}
+.features-006__p2-why-delta-lead{color:var(--muted);max-width:42ch;margin:0;font-size:1.05rem;line-height:1.7}
+.features-006__p2-why-delta-divider{background:var(--line);border:0;max-width:92%;height:1px;margin:28px 0 26px}
+.features-006__p2-why-delta-stats{gap:36px;display:flex}
+.features-006__p2-why-delta-stat{flex-direction:column;gap:6px;min-width:0;display:flex;position:relative}
+.features-006__p2-why-delta-stat+.features-006__p2-why-delta-stat{padding-left:36px}
+.features-006__p2-why-delta-stat+.features-006__p2-why-delta-stat:before{background:var(--line);content:"";width:1px;position:absolute;top:6px;bottom:6px;left:0}
+.features-006__p2-why-delta-stat strong{color:var(--navy);letter-spacing:-.03em;font-size:clamp(2rem,3vw,2.55rem);font-weight:650;line-height:1}
+.features-006__p2-why-delta-stat span{color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-size:.68rem;font-weight:600}
+.features-006__p2-why-delta-cards{gap:16px;display:grid}
+.features-006__p2-why-delta-card{background:var(--white);border-radius:18px;grid-template-columns:auto auto minmax(0,1fr);align-items:flex-start;gap:16px;padding:22px 24px;display:grid;box-shadow:0 10px 28px -16px color-mix(in srgb, var(--c-dark) 27.8%, transparent),0 1px color-mix(in srgb, var(--c-dark) 3.9%, transparent)}
+.features-006__p2-why-delta-num{color:var(--red-brand);letter-spacing:.04em;padding-top:2px;font-size:.78rem;font-weight:600;line-height:1.2}
+.features-006__p2-why-delta-card-rule{background:color-mix(in srgb, var(--c-dark) 12.2%, transparent);align-self:stretch;width:1px;min-height:100%}
+.features-006__p2-why-delta-card h3{color:var(--navy);letter-spacing:-.02em;margin:0 0 6px;font-size:1.05rem;font-weight:700;line-height:1.3}
+.features-006__p2-why-delta-card p{color:var(--muted);margin:0;font-size:.95rem;line-height:1.6}
+@media (max-width:1023px){
+.features-006__p2-why-delta{grid-template-columns:1fr;gap:36px}
+.features-006__p2-why-delta-lead, .features-006__p2-why-delta-divider{max-width:none}
+}
+@media (max-width:767px){
+.features-006__p2-why-delta-title{font-size:clamp(1.9rem,8vw,2.35rem)}
+.features-006__p2-why-delta-stats{gap:24px}
+.features-006__p2-why-delta-stat+.features-006__p2-why-delta-stat{padding-left:24px}
+.features-006__p2-why-delta-card{gap:12px;padding:18px}
+}
+#features-006-why-group-delta, section.features-006__p2-proof.features-006__p2-why-delta-section{padding-bottom:0!important}
+@media (max-width:760px){
+.features-006__p2-proof{padding-top:78px;padding-bottom:78px}
+}
+:where(.features-006) [id]{scroll-margin-top:calc(var(--header-height) + 24px)}
+@media (prefers-reduced-motion:reduce){
+:where(.features-006) [data-phase2-section]{opacity:1!important;transform:none!important}
+}
+:where(.features-006) [data-phase2-page=about] section h2{letter-spacing:-.02em;font-size:80px;line-height:1.08}
+:where(.features-006) [data-phase2-page=about] section p:not(.p2-kicker):not(.p3-about-metric-label):not(.p3-leader-designation):not(.p3-timeline-year){font-size:18px;line-height:1.65}
+@media (max-width:900px){
+:where(.features-006) [data-phase2-page=about] section h2{font-size:clamp(2.4rem,8vw,48px)}
+}
+:where(.features-006) [data-phase2-page=delta-ports] [data-phase2-section], :where(.features-006) [data-phase2-page=services] [data-phase2-section], :where(.features-006) [data-phase2-page=sustainability] [data-phase2-section], :where(.features-006) [data-phase2-page=legal] [data-phase2-section]{scroll-margin-top:calc(var(--header-height) + 68px)}
+:where(.features-006) [data-phase2-page=home]>section:not(.p2-home-hero){margin-top:0!important;margin-bottom:0!important;padding-top:clamp(64px,6vw,108px)!important;padding-bottom:clamp(64px,6vw,108px)!important}
+@media (max-width:760px){
+:where(.features-006) [data-phase2-page=home]>section:not(.p2-home-hero){padding-top:60px!important;padding-bottom:60px!important}
+}
+:where(.features-006) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:64px!important;padding-bottom:64px!important}
+@media (max-width:768px){
+:where(.features-006) [data-phase2-page=sustainability] [data-phase2-section]{padding-top:48px!important;padding-bottom:48px!important}
+}
+#features-006-why-group-delta, section.features-006__p2-proof.features-006__p2-why-delta-section{padding-bottom:0!important}
+:where(.features-006) [data-phase2-page=tech-delta], :where(.features-006) [data-phase2-page=worldwide-automotive]{color:var(--c-dark);background:var(--c-light)}
+:where(.features-006) [data-phase2-page=odc]{--odc-ink:var(--c-dark);--odc-bg:var(--c-light);background:var(--odc-bg);color:var(--odc-ink)}
+:where(.features-006) [data-phase2-page=odc] h2, :where(.features-006) [data-phase2-page=odc] h3{color:var(--odc-ink);letter-spacing:-.03em;font-family:inherit;font-weight:400}
