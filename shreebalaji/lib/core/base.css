@@ -1,0 +1,8 @@
+/* Page-level base for pages built from library sections. Sections bring all their own styles. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;font-size:16px}
+body{margin:0}
+/* headers often overlay the next section (absolute/fixed); each section is isolated, so lift header sections above the rest */
+[data-lib^="header-"]{position:relative;z-index:100}
+/* lib.js moves an open collapsed menu into .w-nav-overlay (created at runtime, so no section CSS carries this webflow.css rule) */
+.w-nav-overlay{position:absolute;overflow:hidden;display:none;top:100%;left:0;right:0}
+.w-nav-overlay [data-nav-menu-open]{top:0}
