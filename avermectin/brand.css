@@ -338,3 +338,14 @@ a{color:inherit}
   .revs-hint{display:block;text-align:center;font-size:13px;color:#555;margin-top:14px}
   .ftr{padding-bottom:84px!important}
 }
+/* sticky bar price */
+.sticky__p{display:block;font-style:normal;font-size:16px;color:var(--dark);margin-top:1px}
+.sticky__p strong{font-weight:700;color:#b8480a}
+.sticky__p s{font-size:13px;color:#666}
+.sticky__t span{display:block}
+@media (max-width:991px){
+  .sticky__t b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sticky__p{font-size:15px}
+  .sticky__t span{display:none}
+  .sticky__in{gap:10px}
+}

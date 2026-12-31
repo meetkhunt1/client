@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="brand.css?v=1798720878">
+<link rel="stylesheet" href="brand.css?v=1798721347">
 </head>
 <body>
 
@@ -273,7 +273,7 @@
 <div class="sticky" id="sticky" aria-hidden="true">
   <div class="sticky__in">
     <img src="img/avermectin-pour-on-box-and-tubes.webp" alt="" width="56" height="56">
-    <div class="sticky__t"><b>Avermectin Pour-On Solution</b><span>Once a month · Dogs &amp; cats · 30-day money back</span></div>
+    <div class="sticky__t"><b>Avermectin Pour-On Solution</b><em class="sticky__p" id="stickyP">2 Packs &middot; <strong>$49.99</strong> <s>$59.98</s></em><span>Once a month · Dogs &amp; cats · 30-day money back</span></div>
     <a class="cta" href="#" tabindex="-1">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#e8650a" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </div>
@@ -287,8 +287,9 @@
 })();
 </script>
 <script>
-(function(){var f=document.getElementById('bundles'),t=document.getElementById('heroCtaT');if(!f||!t)return;
-f.addEventListener('change',function(e){if(e.target.name==='bundle')t.textContent='Shop Now \u00b7 '+e.target.dataset.price;});})();
+(function(){var f=document.getElementById('bundles'),t=document.getElementById('heroCtaT'),s=document.getElementById('stickyP');if(!f||!t)return;
+f.addEventListener('change',function(e){var r=e.target;if(r.name!=='bundle')return;t.textContent='Shop Now \u00b7 '+r.dataset.price;
+if(s){var c=r.parentNode,w=c.querySelector('.bun__p s');s.innerHTML=c.querySelector('.bun__n').textContent+' \u00b7 <strong>'+r.dataset.price+'</strong>'+(w?' <s>'+w.textContent+'</s>':'');}});})();
 </script>
 </body>
 </html>
