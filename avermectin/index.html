@@ -20,49 +20,26 @@
 
 <main>
 
-<!-- hero -->
-<section class="hero sec--cream" data-lib="custom-hero">
+<!-- hero: full-width background image, text on the left -->
+<section class="hero" data-lib="custom-hero">
+  <picture class="hero__bg">
+    <source media="(max-width:991px)" srcset="img/avermectin-pour-on-hero-dog-cat-mobile.webp">
+    <img src="img/avermectin-pour-on-hero-dog-cat.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes with a dog and a cat" width="2000" height="848" fetchpriority="high">
+  </picture>
   <div class="container">
-    <div class="hero__row">
-      <div class="hero__l">
-        <p class="hero__tag"><i></i> Monthly parasite care for dogs &amp; cats</p>
-        <h1>The Monthly Pour-On That <u>Covers Fleas, Ticks &amp; Worms</u> Without the Pill Fight</h1>
-
-        <!-- mobile: gallery sits right under the headline, like the reference -->
-        <div class="only-m" id="gal-slot-m"></div>
-
-        <ul class="checks">
-          <li>Fleas, Ticks, Mites &amp; Lice Covered</li>
-          <li>Roundworms &amp; Hookworms in the Same Dose</li>
-          <li>No Pills to Hide in Food</li>
-          <li>One Squeeze, Once a Month</li>
-        </ul>
-        <div class="cta-wrap">
-          <!-- CHECKOUT: set this href (and the other .cta links) to the product / checkout URL -->
-          <a class="cta" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
-        </div>
-      </div>
-      <div class="hero__r" id="gal-slot-d">
-        <div id="gal">
-          <img class="gal__main" id="gal-main" src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes on a coffee table, with a dog and a cat relaxing behind" width="1200" height="896" fetchpriority="high">
-          <div class="gal__thumbs" id="gal-thumbs">
-            <button type="button" aria-current="true" aria-label="Photo 1"><img src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution on a coffee table with a dog and a cat behind"></button>
-            <button type="button" aria-label="Photo 2"><img src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes"></button>
-            <button type="button" aria-label="Photo 3"><img src="img/avermectin-pour-on-flat-lay.webp" alt="Avermectin Pour-On Solution box and tubes laid flat"></button>
-            <button type="button" aria-label="Photo 4"><img src="img/step-snip-the-tube.webp" alt="Hands snipping the tip off an orange single-dose tube"></button>
-            <button type="button" aria-label="Photo 5"><img src="img/step-apply-to-skin.webp" alt="Pour-on being applied at the back of a dog's neck"></button>
-          </div>
-        </div>
-        <div class="dosecard only-d">
-          <b>Dose by weight, once a month</b>
-          <table>
-            <tr><td>2.2 – 11 lbs</td><td>0.5 ml</td></tr>
-            <tr><td>11 – 22 lbs</td><td>1 ml</td></tr>
-            <tr><td>22 – 44 lbs</td><td>1.5 ml</td></tr>
-            <tr><td>44 – 88 lbs</td><td>3 ml</td></tr>
-          </table>
-        </div>
+    <div class="hero__l">
+      <p class="hero__tag"><i></i> Monthly parasite care for dogs &amp; cats</p>
+      <h1>Monthly Flea, Tick &amp; Worm Cover <u>Without the Pill Fight</u></h1>
+      <p class="hero__sub">One squeeze on the skin, once a month, dosed by your pet's weight.</p>
+      <ul class="checks">
+        <li>Fleas, Ticks, Mites &amp; Lice Covered</li>
+        <li>Roundworms &amp; Hookworms in the Same Dose</li>
+        <li>No Pills to Hide in Food</li>
+      </ul>
+      <div class="cta-wrap">
+        <!-- CHECKOUT: set this href (and the other .cta links) to the product / checkout URL -->
+        <a class="cta" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
       </div>
     </div>
   </div>
@@ -89,6 +66,15 @@
         <h3>Step 3: Part the fur &amp; squeeze</h3>
         <p>Apply onto dry skin at the back of the neck and let it dry. Repeat once a month.</p>
       </div>
+    </div>
+    <div class="dosecard">
+      <b>Dose by weight, once a month</b>
+      <table>
+        <tr><td>2.2 – 11 lbs</td><td>0.5 ml</td></tr>
+        <tr><td>11 – 22 lbs</td><td>1 ml</td></tr>
+        <tr><td>22 – 44 lbs</td><td>1.5 ml</td></tr>
+        <tr><td>44 – 88 lbs</td><td>3 ml</td></tr>
+      </table>
     </div>
   </div>
 </section>
@@ -317,16 +303,10 @@
 
 <script>
 (function(){
-  var main=document.getElementById('gal-main'),th=[].slice.call(document.querySelectorAll('#gal-thumbs button'));
-  th.forEach(function(b){b.addEventListener('click',function(){var i=b.querySelector('img');main.src=i.src;main.alt=i.alt;th.forEach(function(x){x.setAttribute('aria-current',x===b)})})});
-  // the gallery sits under the headline on mobile and in the right column on desktop (same as the reference)
-  var g=document.getElementById('gal'),sm=document.getElementById('gal-slot-m'),sd=document.getElementById('gal-slot-d'),mq=window.matchMedia('(max-width:991px)');
-  function place(){if(mq.matches){sm.appendChild(g)}else{sd.insertBefore(g,sd.firstChild)}}
   // sticky bar: show once the hero button has scrolled out of view
   var st=document.getElementById('sticky'),hc=document.querySelector('.hero .cta');
   function onS(){var on=hc.getBoundingClientRect().bottom<0;st.classList.toggle('show',on);st.setAttribute('aria-hidden',!on);st.querySelector('a').tabIndex=on?0:-1}
   window.addEventListener('scroll',onS,{passive:true});onS();
-  place();(mq.addEventListener?mq.addEventListener('change',place):mq.addListener(place));
 })();
 </script>
 </body>
