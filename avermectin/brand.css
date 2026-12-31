@@ -1,7 +1,7 @@
 /* Avermectin Pour-On sales page. Layout, type scale and spacing follow the Plateful reference
    (try.plateful.co/sp-fwm): Outfit, 1140px container, cream/white bands, 60px section padding.
    Their brown is swapped for the pack's navy; the orange label colour matches the tubes. */
-:root{--dark:#14213d;--ink:#121212;--text:#212529;--muted:#737373;--cream:#faf7ef;--orange:#c2560f;--green:#00a651;--green-d:#008c44;--red:#e60000;--line:#dcdcdc}
+:root{--btn:#e8650a;--btn-d:#c9540a;--dark:#14213d;--ink:#121212;--text:#212529;--muted:#737373;--cream:#faf7ef;--orange:#c2560f;--green:#00a651;--green-d:#008c44;--red:#e60000;--line:#dcdcdc}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.5;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
@@ -24,8 +24,8 @@ a{color:inherit}
 .bar span{font-size:15px;font-weight:700}
 
 /* cta */
-.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:60px;padding:12px 20px;border-radius:5px;background:var(--green);color:#fff;font-size:24px;font-weight:700;line-height:1.2;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,.2);transition:background .15s}
-.cta:hover{background:var(--green-d)}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:60px;padding:12px 20px;border-radius:5px;background:var(--btn);color:#fff;font-size:24px;font-weight:700;line-height:1.2;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,.2);transition:background .15s}
+.cta:hover{background:var(--btn-d)}
 .cta svg{width:28px;height:28px;flex:none}
 .cta--sm{font-size:19px;min-height:58px}
 .cta-wrap{max-width:473px;margin-top:28px}
@@ -137,8 +137,8 @@ a{color:inherit}
 .vs tbody tr:last-child th,.vs tbody tr:last-child td{border-bottom:0}
 .vs thead th{font-size:20px;font-weight:700;color:var(--dark);line-height:1.2}
 .vs tbody th{text-align:left;font-weight:600;color:var(--ink)}
-.vs .vs__us{background:#e9f7ef;width:26%}
-.vs thead .vs__us{background:var(--green);color:#fff}
+.vs .vs__us{background:#fdf0e3;width:26%}
+.vs thead .vs__us{background:var(--btn);color:#fff}
 .vs td:last-child,.vs thead th:last-child{width:22%}
 .vs__y,.vs__n{display:inline-block;width:26px;height:26px;border-radius:50%;vertical-align:middle}
 .vs__y{background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/15px no-repeat}
@@ -271,7 +271,7 @@ a{color:inherit}
   .rev__text{font-size:17px;line-height:25px}
   .sticky__in > img,.sticky__t span{display:none}
   .sticky__t b{font-size:15px}
-  .sticky .cta{font-size:17px;padding:8px 18px;min-height:46px}
+  .sticky .cta{font-size:19px;padding:8px 18px;min-height:46px}
   .gbox__h h3{font-size:24px;line-height:28px}
   .faq summary{font-size:17px;line-height:24px;padding-right:6px}
   .faq details p{padding:0 10px 18px 0;font-size:16px}
