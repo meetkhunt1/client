@@ -1,16 +1,15 @@
 /* Brand overrides: tokens set here win over each section's defaults. */
-.hero-175, .features-297, .features-298, .cta-139, .features-299, .features-301, .cta-140, .faq-127, .cta-141, .footer-146 {
-  --c-accent: #1d3461;
-  --c-dark: #16213a;
-  --c-dark-2: #3d4659;
-  --c-light-3: #eef2fb;
-  --c-light-4: #eef2fb;
-}
 /* Page adjustments (see redesign.json) */
-.hero-175 .custom-wordmark{font:800 1.05rem/1 Inter,system-ui,sans-serif;letter-spacing:.08em;color:#1d3461}
-[data-lib] a[data-slot=link][href='#']:hover,[data-lib] a[data-slot=link][href='#']:active{background-color:#2b4a85!important}
-[data-lib=features-297],[data-lib=features-298],[data-lib=cta-139],[data-lib=features-299],[data-lib=features-301]{padding:56px 0}
-@media (max-width:767px){[data-lib=features-297],[data-lib=features-298],[data-lib=cta-139],[data-lib=features-299],[data-lib=features-301]{padding:44px 0}}
-[data-lib=features-298],[data-lib=features-299],[data-lib=cta-141]{background:var(--c-light-3)}
-[data-lib=features-297] > div > div > main > div,[data-lib=features-298] > div > div > main > div,[data-lib=cta-139] > div > div > main > div,[data-lib=features-299] > div > div > main > div,[data-lib=features-301] > div > div > main > div{margin-bottom:0}
+.header-048 .custom-wordmark{font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:.14em;color:#10233b;white-space:nowrap;width:auto!important;max-width:none!important;overflow:visible}.header-048 .header-048__wt-header-logo-wrapper,.header-048 .header-048__wt-header-logo,.header-048 .header-048__wt-header-logo-link{width:auto!important;max-width:none!important;display:flex;align-items:center}
+@media (min-width:1200px){.header-048 .header-048__wt-page-nav-mega-list{display:flex!important;flex-direction:row!important;gap:32px;align-items:center}.header-048 .header-048__wt-page-nav-mega-item{border:0!important;padding:0!important;margin:0!important}.header-048 .header-048__wt-page-nav-mega-link{border:0!important;padding:8px 0!important}}
+.header-048 [hidden]{display:none!important}
+[data-lib=product-024],[data-lib=product-024] sticky-buy-button{--color-button-primary-background:#10233b;--color-button-primary-text:#fff;--color-button-primary-background-hover:#1d3d66;--color-button-primary-text-hover:#fff}
+[data-lib=product-024]{padding-top:40px;padding-bottom:40px}
+[data-lib=features-062]{padding-bottom:16px}
+[data-lib=process-013]{padding:16px 0}
+[data-lib=faq-021] .custom-faq-title{font-family:inherit;font-size:clamp(1.6rem,2.4vw,2.2rem);line-height:1.2;font-weight:600;color:#10233b;text-align:center;margin:0 0 24px}
 [data-lib=footer-146]{padding-top:24px}
+collapsible-section[data-open=true] .wt-collapse__target{grid-template-rows:1fr!important;padding-bottom:16px}collapsible-section[data-open=true] [role=button] svg{transform:rotate(45deg);transition:transform .2s}
+[data-lib=product-024] button[name=add],[data-lib=product-024] sticky-buy-button button{background:#10233b!important;color:#fff!important;border-color:#10233b!important}[data-lib=product-024] button[name=add]:hover,[data-lib=product-024] sticky-buy-button button:hover{background:#1d3d66!important}
+[data-lib=faq-021]{padding-top:56px}
+.header-048 .header-048__wt-header-logo-wrapper{align-self:center}
