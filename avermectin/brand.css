@@ -1,0 +1,16 @@
+/* Brand overrides: tokens set here win over each section's defaults. */
+.hero-175, .features-297, .features-298, .cta-139, .features-299, .features-301, .cta-140, .faq-127, .cta-141, .footer-146 {
+  --c-accent: #1d3461;
+  --c-dark: #16213a;
+  --c-dark-2: #3d4659;
+  --c-light-3: #eef2fb;
+  --c-light-4: #eef2fb;
+}
+/* Page adjustments (see redesign.json) */
+.hero-175 .custom-wordmark{font:800 1.05rem/1 Inter,system-ui,sans-serif;letter-spacing:.08em;color:#1d3461}
+[data-lib] a[data-slot=link][href='#']:hover,[data-lib] a[data-slot=link][href='#']:active{background-color:#2b4a85!important}
+[data-lib=features-297],[data-lib=features-298],[data-lib=cta-139],[data-lib=features-299],[data-lib=features-301]{padding:56px 0}
+@media (max-width:767px){[data-lib=features-297],[data-lib=features-298],[data-lib=cta-139],[data-lib=features-299],[data-lib=features-301]{padding:44px 0}}
+[data-lib=features-298],[data-lib=features-299],[data-lib=cta-141]{background:var(--c-light-3)}
+[data-lib=features-297] > div > div > main > div,[data-lib=features-298] > div > div > main > div,[data-lib=cta-139] > div > div > main > div,[data-lib=features-299] > div > div > main > div,[data-lib=features-301] > div > div > main > div{margin-bottom:0}
+[data-lib=footer-146]{padding-top:24px}
