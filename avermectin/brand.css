@@ -146,6 +146,8 @@ a{color:inherit}
 
 /* safety box (guarantee slot) */
 .gbox{max-width:817px;margin:45px auto 0;background:#fff;border-radius:10px;padding:20px 30px;text-align:left}
+.gbadge{width:120px;height:120px}
+.gbox__h:has(.gbadge){grid-template-columns:120px 1fr}
 .gbox__h{display:grid;grid-template-columns:95px 1fr;gap:15px;align-items:center;padding-bottom:20px;border-bottom:1px solid #e9e9e9}
 .gbox__h h3{font-size:26px;line-height:32px;font-weight:700}
 .seal{width:89px;height:89px;border-radius:50%;background:var(--dark);color:#ffe87c;display:grid;place-items:center}
