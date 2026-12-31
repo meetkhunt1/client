@@ -42,6 +42,7 @@ a{color:inherit}
 .hero__proof{display:flex;align-items:center;gap:12px;font-size:19px;line-height:24px;font-weight:500;color:var(--ink)}
 .tstars{display:inline-flex;gap:3px}
 .tstars span{width:26px;height:26px;background:#00b67a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 3.200l2.500 5.500 6 .700-4.500 4.100 1.300 5.900L12 16.300 6.700 19.400 8 13.500 3.500 9.400l6-.700z'/%3E%3C/svg%3E") center/19px no-repeat}
+.tstars span.half{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 3.200l2.500 5.500 6 .700-4.500 4.100 1.300 5.900L12 16.300 6.700 19.400 8 13.500 3.500 9.400l6-.700z'/%3E%3C/svg%3E"),linear-gradient(90deg,#00b67a 50%,#dcdce6 50%);background-color:transparent;background-size:19px,100%;background-position:center,center;background-repeat:no-repeat}
 .hero h1{font-size:47.68px;line-height:1.22;font-weight:700;color:var(--dark);margin-top:10px;letter-spacing:-.01em}
 .hero h1 u{text-underline-offset:6px;text-decoration-thickness:3px}
 .hero__sub{font-size:20px;line-height:28px;margin-top:16px;color:var(--text);max-width:520px}
@@ -191,6 +192,7 @@ a{color:inherit}
   .hero__l{max-width:none}
   .hero__proof{font-size:15px;gap:9px}
   .tstars span{width:20px;height:20px;background-size:15px}
+  .tstars span.half{background-size:15px,100%}
   .hero h1{font-size:30px;line-height:38px;margin:8px 0 0}
   .hero__sub{font-size:16px;line-height:24px;margin-top:12px}
   .checks{margin-top:22px}
