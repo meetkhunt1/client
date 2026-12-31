@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="brand.css?v=202612311637">
+<link rel="stylesheet" href="brand.css?v=1798720191">
 </head>
 <body>
 
@@ -36,9 +36,25 @@
         <li>Roundworms &amp; Hookworms in the Same Dose</li>
         <li>No Pills to Hide in Food</li>
       </ul>
-      <div class="cta-wrap">
+      <!-- PRICES: draft placeholder prices. Replace data-price / data-was and the visible numbers with the real ones. -->
+      <fieldset class="bundles" id="bundles">
+        <legend>Choose your pack</legend>
+        <label class="bun">
+          <input type="radio" name="bundle" value="1" data-price="$29.99">
+          <span class="bun__in"><b class="bun__n">1 Pack</b><strong class="bun__p">$29.99</strong><span class="bun__e">$29.99 / pack</span></span>
+        </label>
+        <label class="bun">
+          <input type="radio" name="bundle" value="2" data-price="$49.99" checked>
+          <span class="bun__in"><em class="bun__tag">Most Popular</em><b class="bun__n">2 Packs</b><strong class="bun__p">$49.99 <s>$59.98</s></strong><span class="bun__e">$25.00 / pack</span></span>
+        </label>
+        <label class="bun">
+          <input type="radio" name="bundle" value="3" data-price="$64.99">
+          <span class="bun__in"><em class="bun__tag bun__tag--dark">Best Value</em><b class="bun__n">3 Packs</b><strong class="bun__p">$64.99 <s>$89.97</s></strong><span class="bun__e">$21.66 / pack</span></span>
+        </label>
+      </fieldset>
+      <div class="cta-wrap cta-wrap--bun">
         <!-- CHECKOUT: set this href (and the other .cta links) to the product / checkout URL -->
-        <a class="cta" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#e8650a" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="cta" href="#" id="heroCta"><span id="heroCtaT">Shop Now &middot; $49.99</span> <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#e8650a" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
       </div>
     </div>
@@ -268,6 +284,10 @@
   function onS(){var on=hc.getBoundingClientRect().bottom<0;st.classList.toggle('show',on);st.setAttribute('aria-hidden',!on);st.querySelector('a').tabIndex=on?0:-1}
   window.addEventListener('scroll',onS,{passive:true});onS();
 })();
+</script>
+<script>
+(function(){var f=document.getElementById('bundles'),t=document.getElementById('heroCtaT');if(!f||!t)return;
+f.addEventListener('change',function(e){if(e.target.name==='bundle')t.textContent='Shop Now \u00b7 '+e.target.dataset.price;});})();
 </script>
 </body>
 </html>
