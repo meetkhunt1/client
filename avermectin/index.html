@@ -7,363 +7,238 @@
 <meta name="description" content="Avermectin Pour-On Solution: a once-a-month pour-on for dogs and cats. Helps protect against fleas, ticks, ear mites, mange mites, lice, roundworms and hookworms. Dosed by weight, no pills.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="brand.css">
 </head>
 <body>
 
-<!-- ===== ticker ===== -->
-<div class="ticker" aria-label="What it covers">
-  <div class="ticker__track">
-    <span>Fleas</span><span>Ticks</span><span>Ear mites</span><span>Mange mites</span><span>Lice</span><span>Roundworms</span><span>Hookworms</span><span>Once a month</span><span>Dogs &amp; cats</span>
-    <span aria-hidden="true">Fleas</span><span aria-hidden="true">Ticks</span><span aria-hidden="true">Ear mites</span><span aria-hidden="true">Mange mites</span><span aria-hidden="true">Lice</span><span aria-hidden="true">Roundworms</span><span aria-hidden="true">Hookworms</span><span aria-hidden="true">Once a month</span><span aria-hidden="true">Dogs &amp; cats</span>
-  </div>
+<!-- top bar -->
+<div class="bar">
+  <b>Once-a-month pour-on for dogs &amp; cats</b>
+  <span>Fleas · Ticks · Mites · Lice · Worms</span>
 </div>
 
-<!-- ===== header ===== -->
-<header class="hdr" data-lib="header-custom">
-  <div class="wrap hdr__in">
-    <!-- LOGO: replace the two lines inside this link with <img src="img/logo.png" alt="Brand name"> -->
-    <a class="brand" href="#top" aria-label="Avermectin Pour-On, home">
-      <span class="brand__dot"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1b33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.300 6 10.500a6 6 0 0 1-12 0C6 10.300 8.500 7.200 12 3z"/></svg></span>
-      AVERMECTIN
-    </a>
-    <nav class="nav" aria-label="Page">
-      <a href="#covers">What it covers</a><a href="#how">How to apply</a><a href="#dose">Dose finder</a><a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn" href="#buy">Shop now</a>
-  </div>
-</header>
+<main>
 
-<main id="top">
+<!-- hero -->
+<section class="hero sec--cream" data-lib="custom-hero">
+  <div class="container">
+    <div class="hero__row">
+      <div class="hero__l">
+        <p class="hero__tag"><i></i> Monthly parasite care for dogs &amp; cats</p>
+        <h1>The Monthly Pour-On That <u>Covers Fleas, Ticks &amp; Worms</u> Without the Pill Fight</h1>
 
-<!-- ===== hero ===== -->
-<section class="hero" data-lib="custom-hero">
-  <div class="wrap hero__grid">
-    <div>
-      <span class="pill"><i>✓</i> Once-a-month pour-on for dogs &amp; cats</span>
-      <h1>Fleas, ticks and worms don't take a <mark>month off.</mark></h1>
-      <p class="lede">Neither should their protection. One squeeze on the skin, dosed by your pet's weight, and you're done until next month. No pills. No hiding it in cheese.</p>
-      <ul class="ticks">
-        <li>Fleas, ticks, ear mites, mange mites and lice</li>
-        <li>Roundworms and hookworms, in the same dose</li>
-        <li>Single-dose tubes: snip, part the fur, squeeze</li>
-      </ul>
-      <div class="hero__cta">
-        <a class="btn" href="#buy">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn--ghost" href="#dose">Find my pet's dose</a>
+        <!-- mobile: gallery sits right under the headline, like the reference -->
+        <div class="only-m" id="gal-slot-m"></div>
+
+        <ul class="checks">
+          <li>Fleas, Ticks, Mites &amp; Lice Covered</li>
+          <li>Roundworms &amp; Hookworms in the Same Dose</li>
+          <li>No Pills to Hide in Food</li>
+          <li>One Squeeze, Once a Month</li>
+        </ul>
+        <div class="cta-wrap">
+          <!-- CHECKOUT: set this href (and the other .cta links) to the product / checkout URL -->
+          <a class="cta" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> For dogs and cats from 2.2 to 88 lbs</p>
+        </div>
       </div>
-      <p class="hero__note">For dogs and cats from 2.2 to 88 lbs. Read the <a href="#safety">safety notes</a> before use.</p>
-    </div>
-    <div class="hero__art">
-      <img class="hero__img" src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes on a coffee table, with a dog and a cat relaxing behind" width="1200" height="896" fetchpriority="high">
-      <div class="chip chip--a"><b>1</b><span>squeeze<small>once a month</small></span></div>
-      <div class="chip chip--b"><b>0</b><span>pills<small>to hide in food</small></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== tilted band ===== -->
-<div class="band" aria-hidden="true">
-  <div class="ticker__track">
-    <span>Snip the tip</span><span>Part the fur</span><span>Squeeze onto skin</span><span>Done for the month</span><span>Snip the tip</span><span>Part the fur</span><span>Squeeze onto skin</span><span>Done for the month</span>
-    <span>Snip the tip</span><span>Part the fur</span><span>Squeeze onto skin</span><span>Done for the month</span><span>Snip the tip</span><span>Part the fur</span><span>Squeeze onto skin</span><span>Done for the month</span>
-  </div>
-</div>
-
-<!-- ===== problem ===== -->
-<section class="sec" data-lib="custom-problem">
-  <div class="wrap split">
-    <div class="split__media">
-      <img class="photo" src="img/dog-scratching-fleas.webp" alt="Dog sitting on a rug scratching behind its ear" width="1100" height="821" loading="lazy">
-      <span class="stamp">Sound familiar?</span>
-    </div>
-    <div >
-      <span class="eyebrow">The problem</span>
-      <h2 style="margin-top:14px">Scratching is the last sign, <mark>not the first.</mark></h2>
-      <p class="lede" style="margin-top:18px">Pets pick up parasites in the places they go every day. Some you can see. Some you can't.</p>
-      <ul class="xlist">
-        <li><div><b>Fleas hitch a ride</b><span>From the yard, the park, shared bedding and other pets.</span></div></li>
-        <li><div><b>Ticks wait in long grass</b><span>On walks, trails and the edge of the garden.</span></div></li>
-        <li><div><b>Mites and lice hide in the coat</b><span>Ear mites and mange mites are easy to miss.</span></div></li>
-        <li><div><b>Worms live out of sight</b><span>Roundworms and hookworms give no early warning.</span></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== pill fight ===== -->
-<section class="sec" style="padding-top:0" data-lib="custom-pill">
-  <div class="wrap split split--flip">
-    <div class="split__media">
-      <img class="photo" src="img/dog-refusing-pill.webp" alt="Dog turning its head away from a tablet hidden in a piece of cheese" width="1100" height="821" loading="lazy">
-    </div>
-    <div >
-      <span class="eyebrow">Why monthly care gets skipped</span>
-      <h2 style="margin-top:14px">If it's a fight to give, it <mark>doesn't get given.</mark></h2>
-      <p class="lede" style="margin-top:18px">Tablets get spat out. Doses hidden in cheese get found. And the treatment that's a struggle every month is the one that quietly gets put off.</p>
-      <p style="margin-top:18px;font-weight:600">A pour-on skips the mouth altogether. It goes on the skin, at the back of the neck, in a few seconds.</p>
-      <a class="btn" href="#how" style="margin-top:26px">See how it works</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== coverage bento ===== -->
-<section class="sec sec--ink on-dark" id="covers" data-lib="custom-coverage">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">What it covers</span>
-      <h2>One pour-on. <mark>Seven</mark> kinds of parasite.</h2>
-      <p class="lede">Most pets need more than one product to stay covered. This one works on the pests outside and the parasites inside.</p>
-    </div>
-    <div class="bento">
-      <div class="tile tile--pack">
-        <img src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes" width="1024" height="1024" loading="lazy">
-        <div class="tile__cap">Avermectin Pour-On Solution · single-dose tubes</div>
-      </div>
-      <div class="tile tile--wide">
-        <span class="tile__n">5</span>
-        <h3>Pests on the outside</h3>
-        <p>The ones that bite, itch and spread between pets.</p>
-        <div class="tags"><span>Fleas</span><span>Ticks</span><span>Ear mites</span><span>Mange mites</span><span>Lice</span></div>
-      </div>
-      <div class="tile tile--amber">
-        <span class="tile__n">2</span>
-        <h3>Parasites on the inside</h3>
-        <p>Covered by the same monthly dose.</p>
-        <div class="tags"><span>Roundworms</span><span>Hookworms</span></div>
-      </div>
-      <div class="tile">
-        <span class="tile__n">0</span>
-        <h3>Pills to swallow</h3>
-        <p>It's applied to the skin, so there's nothing to hide in food.</p>
+      <div class="hero__r" id="gal-slot-d">
+        <div id="gal">
+          <img class="gal__main" id="gal-main" src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes on a coffee table, with a dog and a cat relaxing behind" width="1200" height="896" fetchpriority="high">
+          <div class="gal__thumbs" id="gal-thumbs">
+            <button type="button" aria-current="true" aria-label="Photo 1"><img src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution on a coffee table with a dog and a cat behind"></button>
+            <button type="button" aria-label="Photo 2"><img src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes"></button>
+            <button type="button" aria-label="Photo 3"><img src="img/avermectin-pour-on-flat-lay.webp" alt="Avermectin Pour-On Solution box and tubes laid flat"></button>
+            <button type="button" aria-label="Photo 4"><img src="img/step-snip-the-tube.webp" alt="Hands snipping the tip off an orange single-dose tube"></button>
+            <button type="button" aria-label="Photo 5"><img src="img/step-apply-to-skin.webp" alt="Pour-on being applied at the back of a dog's neck"></button>
+          </div>
+        </div>
+        <div class="dosecard only-d">
+          <b>Dose by weight, once a month</b>
+          <table>
+            <tr><td>2.2 – 11 lbs</td><td>0.5 ml</td></tr>
+            <tr><td>11 – 22 lbs</td><td>1 ml</td></tr>
+            <tr><td>22 – 44 lbs</td><td>1.5 ml</td></tr>
+            <tr><td>44 – 88 lbs</td><td>3 ml</td></tr>
+          </table>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== how to apply ===== -->
-<section class="sec" id="how" data-lib="custom-steps">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">How to apply</span>
-      <h2>Three steps. <mark>Under a minute.</mark></h2>
-      <p class="lede">No tablets, no measuring, no wrestling. Here is the whole routine.</p>
-    </div>
+<!-- 3 steps -->
+<section class="sec center" id="how" data-lib="custom-steps">
+  <div class="container">
+    <h2 class="h2">Monthly Protection in 3 Steps</h2>
+    <p class="sub sub--narrow">From weighing your pet to done for the month in under a minute. No tablets, no hiding it in food.</p>
     <div class="steps">
-      <article class="step">
+      <div class="step">
         <img src="img/step-weigh-your-pet.webp" alt="Dog sitting on a pet scale at home" width="1000" height="746" loading="lazy">
-        <div class="step__b"><h3>Weigh your pet</h3><p>The dose depends on weight, so check it first. Use the dose finder below to get the amount.</p></div>
-      </article>
-      <article class="step">
+        <h3>Step 1: Weigh your pet</h3>
+        <p>The dose depends on weight, so check it first and pick the matching dose.</p>
+      </div>
+      <div class="step">
         <img src="img/step-snip-the-tube.webp" alt="Hands snipping the tip off an orange single-dose tube with scissors" width="1000" height="746" loading="lazy">
-        <div class="step__b"><h3>Snip the tip</h3><p>Each tube is a single dose. Snip the tip and it's ready, with nothing to mix.</p></div>
-      </article>
-      <article class="step">
+        <h3>Step 2: Snip the tip</h3>
+        <p>Each tube is a single dose. Snip the tip and it's ready, with nothing to mix.</p>
+      </div>
+      <div class="step">
         <img src="img/step-apply-to-skin.webp" alt="Hand parting the fur at the back of a dog's neck and applying the pour-on to the skin" width="1000" height="746" loading="lazy">
-        <div class="step__b"><h3>Part the fur, squeeze</h3><p>Apply straight onto dry skin at the back of the neck, then let it dry naturally.</p></div>
-      </article>
-    </div>
-    <div class="steps__foot"><span class="loop">↻ Repeat once a month</span><span>Same day each month is easiest to remember.</span></div>
-  </div>
-</section>
-
-<!-- ===== dose finder ===== -->
-<section class="sec dose" id="dose" data-lib="custom-dose">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Dose finder</span>
-      <h2>How much does <mark>your pet</mark> need?</h2>
-      <p class="lede">Drag the slider to your pet's weight to see the monthly dose.</p>
-    </div>
-    <div class="dose__card">
-      <div class="dose__l">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
-          <strong>My pet weighs</strong>
-          <div class="seg" role="group" aria-label="Unit"><button type="button" data-unit="lb" aria-pressed="true">lbs</button><button type="button" data-unit="kg" aria-pressed="false">kg</button></div>
-        </div>
-        <div class="dose__w"><span id="w-out">11</span><small id="w-unit">lbs</small></div>
-        <input type="range" id="w" min="2.2" max="88" step="0.1" value="11" aria-label="Pet weight">
-        <div class="bands" id="bands">
-          <button type="button" data-lb="6"><b>2.2 – 11 lbs</b>0.5 ml</button>
-          <button type="button" data-lb="16"><b>11 – 22 lbs</b>1 ml</button>
-          <button type="button" data-lb="33"><b>22 – 44 lbs</b>1.5 ml</button>
-          <button type="button" data-lb="66"><b>44 – 88 lbs</b>3 ml</button>
-        </div>
-        <p class="fine">Under 2.2 lbs or over 88 lbs? Ask your vet for the right dose.</p>
-      </div>
-      <div class="dose__r" aria-live="polite">
-        <span class="dose__lab">Monthly dose</span>
-        <div class="dose__val"><span id="d-out">0.5</span><small>ml</small></div>
-        <p class="dose__sub">Applied to the skin, once a month.</p>
-        <p class="dose__warn">Never give more than the dose for your pet's weight.</p>
-        <a class="btn" href="#buy" style="margin-top:14px;justify-self:center">Shop now</a>
+        <h3>Step 3: Part the fur &amp; squeeze</h3>
+        <p>Apply onto dry skin at the back of the neck and let it dry. Repeat once a month.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== use cases ===== -->
-<section class="sec" data-lib="custom-usecases">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Made for real life</span>
-      <h2>Wherever they go, <mark>pests go too.</mark></h2>
-      <p class="lede">Outdoor explorers, sofa cats and multi-pet homes all pick up parasites in different ways.</p>
+<!-- features -->
+<section class="sec sec--cream center" id="covers" data-lib="custom-features">
+  <div class="container">
+    <p class="eyebrow">Avermectin Pour-On Solution</p>
+    <h2 class="h2" style="max-width:520px;margin:0 auto">Everything You Need for Monthly Parasite Care</h2>
+    <div class="feat" style="text-align:left">
+      <div class="feat__media">
+        <img src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes" width="1024" height="1024" loading="lazy">
+        <div class="feat__tag"><img src="img/step-snip-the-tube.webp" alt="Single-dose tube being opened" loading="lazy"> Single-Dose Tubes</div>
+      </div>
+      <div class="feat__list">
+        <div class="feat__item">
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l15 6v11c0 10-6.500 17-15 21-8.500-4-15-11-15-21V11l15-6z"/><path d="M17 24l5 5 9-10"/></svg>
+          <div><h3>Covers 7 kinds of parasite</h3><p>Fleas, ticks, ear mites, mange mites, lice, roundworms and hookworms.</p></div>
+        </div>
+        <div class="feat__item">
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="36" height="28" rx="5"/><path d="M15 12a9 9 0 0 1 18 0"/><path d="M24 12v8M19 20h10"/></svg>
+          <div><h3>Dosed by weight</h3><p>Four simple doses for dogs and cats from 2.2 to 88 lbs.</p></div>
+        </div>
+        <div class="feat__item">
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="31" rx="5"/><path d="M7 19h34M16 6v8M32 6v8"/><path d="M18 29l4 4 8-8"/></svg>
+          <div><h3>Once a month</h3><p>One squeeze on the skin and you're done until next month.</p></div>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- possibilities -->
+<section class="sec center" data-lib="custom-usecases">
+  <div class="container">
+    <h2 class="h2">One Pour-On, Every Kind of Pet Life</h2>
+    <p class="sub">Wherever they go, pests go too. Here is where pets pick them up.</p>
     <div class="cards">
-      <article class="card"><img src="img/dog-on-grassy-trail.webp" alt="Dog walking along a grassy trail" width="900" height="1117" loading="lazy"><div><h3>Trail dogs</h3><p>Long grass is where ticks wait.</p></div></article>
-      <article class="card"><img src="img/cat-by-window.webp" alt="Cat resting on a sofa by a window" width="900" height="1117" loading="lazy"><div><h3>Indoor cats</h3><p>Fleas come in on other pets and visitors.</p></div></article>
-      <article class="card"><img src="img/dog-and-cat-asleep.webp" alt="Dog and cat asleep together on a blanket" width="900" height="1117" loading="lazy"><div><h3>Multi-pet homes</h3><p>One product for dogs and cats. Dose each by weight.</p></div></article>
-      <article class="card"><img src="img/dogs-playing-in-park.webp" alt="Two dogs playing in a park" width="900" height="1117" loading="lazy"><div><h3>Social dogs</h3><p>Parks and playmates are where pests swap hosts.</p></div></article>
+      <div class="card"><img src="img/dog-on-grassy-trail.webp" alt="Dog walking along a grassy trail" width="900" height="1117" loading="lazy"><h3>For Trail Walks</h3><p>Long grass is where ticks wait.</p></div>
+      <div class="card"><img src="img/cat-by-window.webp" alt="Cat resting on a sofa by a window" width="900" height="1117" loading="lazy"><h3>For Indoor Cats</h3><p>Fleas come in on other pets and visitors.</p></div>
+      <div class="card"><img src="img/dog-and-cat-asleep.webp" alt="Dog and cat asleep together on a blanket" width="900" height="1117" loading="lazy"><h3>For Multi-Pet Homes</h3><p>One product for dogs and cats. Dose each by weight.</p></div>
+      <div class="card"><img src="img/dogs-playing-in-park.webp" alt="Two dogs playing in a park" width="900" height="1117" loading="lazy"><h3>For Park Play</h3><p>Playmates are where pests swap hosts.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ===== compare ===== -->
-<section class="sec" style="padding-top:clamp(40px,5vw,64px)" data-lib="custom-compare">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Pour-on vs. pills</span>
-      <h2>The easy way to give it <mark>wins.</mark></h2>
-    </div>
-    <div class="vs" role="table" aria-label="Pour-on compared with pills and chews">
-      <div class="vs__row vs__row--h" role="row"><div role="columnheader"></div><div class="vs__us" role="columnheader">Avermectin Pour-On</div><div class="vs__them" role="columnheader">Pills &amp; chews</div></div>
-      <div class="vs__row" role="row"><div role="rowheader"><b>Nothing to swallow</b></div><div class="vs__us" role="cell"><span class="ic ic--y" aria-label="Yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span></div><div class="vs__them" role="cell"><span class="ic ic--n" aria-label="No"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span></div></div>
-      <div class="vs__row" role="row"><div role="rowheader"><b>No hiding it in food</b></div><div class="vs__us" role="cell"><span class="ic ic--y" aria-label="Yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span></div><div class="vs__them" role="cell"><span class="ic ic--n" aria-label="No"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span></div></div>
-      <div class="vs__row" role="row"><div role="rowheader"><b>Works for pets that spit out tablets</b></div><div class="vs__us" role="cell"><span class="ic ic--y" aria-label="Yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span></div><div class="vs__them" role="cell"><span class="ic ic--n" aria-label="No"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span></div></div>
-      <div class="vs__row" role="row"><div role="rowheader"><b>Goes on the skin in seconds</b></div><div class="vs__us" role="cell"><span class="ic ic--y" aria-label="Yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span></div><div class="vs__them" role="cell"><span class="ic ic--n" aria-label="No"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== buy ===== -->
-<section class="sec" id="buy" style="background:var(--cream-2)" data-lib="custom-buy">
-  <div class="wrap buy">
-    <div >
-      <img class="gal__main" id="gal-main" src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes" width="1024" height="1024" loading="lazy">
-      <div class="gal__thumbs" id="gal-thumbs">
-        <button type="button" aria-current="true" aria-label="Photo 1"><img src="img/avermectin-pour-on-box-and-tubes.webp" alt="Avermectin Pour-On Solution box with three orange single-dose tubes" loading="lazy"></button>
-        <button type="button" aria-label="Photo 2"><img src="img/avermectin-pour-on-flat-lay.webp" alt="Avermectin Pour-On Solution box and tubes laid flat" loading="lazy"></button>
-        <button type="button" aria-label="Photo 3"><img src="img/avermectin-pour-on-living-room-dog-cat.webp" alt="Avermectin Pour-On Solution on a coffee table with a dog and a cat behind" loading="lazy"></button>
-        <button type="button" aria-label="Photo 4"><img src="img/step-apply-to-skin.webp" alt="Pour-on being applied at the back of a dog's neck" loading="lazy"></button>
+<!-- what it covers (box slot) -->
+<section class="sec sec--cream center" data-lib="custom-box">
+  <div class="container">
+    <h2 class="h2">What It Covers</h2>
+    <p class="sub" style="color:var(--text)">Pests on the outside and parasites on the inside</p>
+    <div class="box" style="text-align:left">
+      <div class="box__media"><img src="img/avermectin-pour-on-flat-lay.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes laid flat" width="1200" height="896" loading="lazy"></div>
+      <div class="box__r">
+        <ul class="box-list">
+          <li>Fleas</li>
+          <li>Ticks</li>
+          <li>Ear mites and mange mites</li>
+          <li>Lice</li>
+          <li>Roundworms and hookworms</li>
+        </ul>
+        <div class="cta-wrap">
+          <a class="cta cta--sm" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> For dogs and cats from 2.2 to 88 lbs</p>
+        </div>
       </div>
     </div>
-    <div class="buy__info">
-      <span class="eyebrow">Avermectin Pour-On Solution</span>
-      <h2>A whole month of cover, in <mark>one squeeze.</mark></h2>
-      <ul class="ticks" style="margin:0">
-        <li>Fleas, ticks, ear mites, mange mites and lice</li>
-        <li>Roundworms and hookworms</li>
-        <li>Single-dose tubes for dogs and cats, 2.2 to 88 lbs</li>
-      </ul>
-      <div class="buy__box">
-        <div class="buy__dose"><span>Your pet's dose: <b id="buy-dose">0.5 ml</b> / month</span><a href="#dose">Change weight</a></div>
-        <!-- CHECKOUT: set the href to the product / checkout URL -->
-        <a class="btn btn--full" href="#" id="atc">Add to cart <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <div class="mini"><span>Dogs &amp; cats</span><span>Dosed by weight</span><span>Once a month</span></div>
+  </div>
+</section>
+
+<!-- never again -->
+<section class="sec center" data-lib="custom-never">
+  <div class="container">
+    <h2 class="h2" style="color:var(--ink)">Never Fight Over a Pill Again</h2>
+    <p class="sub sub--narrow" style="font-size:18px;line-height:23.4px">If a treatment is <strong>a struggle to give</strong>, it's the one that gets skipped. A pour-on goes on the skin, so there's nothing to swallow.</p>
+    <div class="never" style="text-align:left">
+      <div class="never__l">
+        <ul class="xlist">
+          <li>Tablets spat back out</li>
+          <li>Doses hidden in cheese, then found</li>
+          <li>Wrestling a wriggling pet</li>
+          <li>Missed months and forgotten doses</li>
+          <li>Scratching that keeps coming back</li>
+        </ul>
+        <div class="cta-wrap">
+          <a class="cta cta--sm" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> For dogs and cats from 2.2 to 88 lbs</p>
+        </div>
       </div>
-      <p class="note" id="safety-short"><b>Read before use:</b> not for Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval. <a href="#safety">Full safety notes</a></p>
+      <div class="never__img"><img src="img/dog-refusing-pill.webp" alt="Dog turning its head away from a tablet hidden in a piece of cheese" width="1100" height="821" loading="lazy"></div>
     </div>
   </div>
 </section>
 
-<!-- ===== safety ===== -->
-<section class="sec" id="safety" data-lib="custom-safety">
-  <div class="wrap">
-    <div class="safe">
-      <div style="display:grid;gap:14px">
-        <span class="eyebrow">Safety first</span>
-        <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Read this before the first dose.</h2>
-        <p class="lede">We'd rather you skip the sale than use it on the wrong pet.</p>
+<!-- safety (guarantee slot) -->
+<section class="sec sec--cream center" id="safety" data-lib="custom-safety">
+  <div class="container">
+    <h2 class="h2 h2--lg">Use Avermectin Pour-On the Right Way</h2>
+    <p class="sub" style="max-width:820px;margin-left:auto;margin-right:auto;margin-top:14px;color:var(--text)">It takes a minute to apply. Please take one more to read who it is, and isn't, for.</p>
+    <div class="gbox">
+      <div class="gbox__h">
+        <span class="seal"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l15 6v11c0 10-6.500 17-15 21-8.500-4-15-11-15-21V11l15-6z"/><path d="M24 15v11M24 32v.500"/></svg></span>
+        <h3>Read Before the First Dose</h3>
       </div>
       <ul>
-        <li><i>🐕</i><div><b>Not for MDR1-sensitive breeds</b><span>Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval. These dogs can be poisoned by avermectins.</span></div></li>
-        <li><i>🩺</i><div><b>Ask your vet first for some pets</b><span>Cats, puppies, kittens, very small pets, and pregnant, nursing or sick animals.</span></div></li>
-        <li><i>⚖️</i><div><b>Dose by weight, never more</b><span>Weigh your pet and use only the dose for that weight.</span></div></li>
-        <li><i>👀</i><div><b>Know the signs of a reaction</b><span>Drooling, wobbling, dilated pupils, trembling or unusual tiredness. Wash the area with mild soap and water and call your vet straight away.</span></div></li>
+        <li><strong>Not for MDR1-sensitive breeds.</strong> Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval. These dogs can be poisoned by avermectins.</li>
+        <li><strong>Ask your vet first</strong> for cats, puppies, kittens, very small pets, and pregnant, nursing or sick animals.</li>
+        <li><strong>Dose by weight, never more.</strong> If your pet drools, wobbles, trembles or seems unusually tired, wash the area with mild soap and water and call your vet straight away.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== faq ===== -->
-<section class="sec sec--ink on-dark" id="faq" data-lib="custom-faq">
-  <div class="wrap faq">
-    <div class="faq__side">
-      <span class="eyebrow">Questions, answered</span>
-      <h2>Everything to know before you <mark>squeeze.</mark></h2>
-      <p class="lede">Still unsure whether it suits your pet? Your vet is the best person to ask.</p>
-    </div>
-    <div class="faq__list">
-      <details open><summary>What does it protect against?</summary><p><strong>External pests:</strong> fleas, ticks, ear mites, mange mites and lice. <strong>Internal parasites:</strong> roundworms and hookworms.</p></details>
-      <details><summary>How much do I use?</summary><p>Dose by weight: <strong>0.5 ml</strong> for 2.2 – 11 lbs, <strong>1 ml</strong> for 11 – 22 lbs, <strong>1.5 ml</strong> for 22 – 44 lbs and <strong>3 ml</strong> for 44 – 88 lbs. Never give more than the dose for your pet's weight.</p></details>
+<!-- faq -->
+<section class="sec faq" id="faq" data-lib="custom-faq">
+  <div class="container">
+    <h2 class="h2 center">Frequently Asked Questions</h2>
+    <div class="faq__box">
+      <details open><summary>What does it protect against?</summary><p>External pests: fleas, ticks, ear mites, mange mites and lice. Internal parasites: <strong>roundworms and hookworms</strong>.</p></details>
+      <details><summary>How much do I use?</summary><p>Dose by weight: 0.5 ml for 2.2 – 11 lbs, 1 ml for 11 – 22 lbs, 1.5 ml for 22 – 44 lbs and 3 ml for 44 – 88 lbs. Never give more than the dose for your pet's weight.</p></details>
       <details><summary>How do I apply it?</summary><p>Make sure the coat and skin are dry. Snip the tip of one tube, part the fur at the back of the neck until you can see the skin, and squeeze the dose onto the skin. Let it dry naturally.</p></details>
-      <details><summary>How often do I apply it?</summary><p><strong>Once a month.</strong> Picking the same day each month makes it easy to remember.</p></details>
-      <details><summary>Is it safe for my dog?</summary><p>At the right dose for your dog's weight, avermectins are widely used in pets.</p><p>Some dogs carry the MDR1 gene and can be poisoned by avermectins. <strong>Do not use it on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval.</strong></p></details>
+      <details><summary>How often do I apply it?</summary><p>Once a month. Picking the same day each month makes it easy to remember.</p></details>
+      <details><summary>Is it safe for my dog?</summary><p>At the right dose for your dog's weight, avermectins are widely used in pets. Some dogs carry the MDR1 gene and can be poisoned by avermectins: do not use it on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval.</p></details>
       <details><summary>Can I use it on cats, puppies or kittens?</summary><p>It is made for dogs and cats. Ask your vet first for cats, puppies, kittens, very small pets, and pregnant, nursing or sick animals, and always dose by weight.</p></details>
+      <details><summary>What if my pet reacts to it?</summary><p>Watch for drooling, wobbling, dilated pupils, trembling or unusual tiredness. If you see any of these, wash the area with mild soap and water and call your vet straight away.</p></details>
       <details><summary>What is Avermectin?</summary><p>An antiparasitic compound that comes from a natural soil bacterium. Its discoverers shared the 2015 Nobel Prize in Physiology or Medicine.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ===== closer ===== -->
-<section class="sec" style="padding-bottom:0" data-lib="custom-closer">
-  <div class="wrap">
-    <div class="closer">
-      <img src="img/dog-and-cat-relaxing-on-sofa.webp" alt="Dog and cat relaxing together on a sofa" width="1376" height="768" loading="lazy">
-      <div class="closer__in on-dark">
-        <h2>Ready to skip the monthly <mark>pill fight?</mark></h2>
-        <p>One squeeze on the skin covers fleas, ticks, mites, lice and worms until next month.</p>
-        <a class="btn" href="#buy">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ===== footer ===== -->
-<footer class="ftr" data-lib="custom-footer">
-  <div class="wrap">
-    <div class="ftr__top">
-      <a class="brand" href="#top"><span class="brand__dot"><svg viewBox="0 0 24 24" fill="none" stroke="#0f1b33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.300 6 10.500a6 6 0 0 1-12 0C6 10.300 8.500 7.200 12 3z"/></svg></span>AVERMECTIN</a>
-      <nav class="ftr__nav" aria-label="Footer"><a href="#covers">What it covers</a><a href="#how">How to apply</a><a href="#dose">Dose finder</a><a href="#safety">Safety</a><a href="#faq">FAQ</a></nav>
-    </div>
-    <div class="ftr__legal">
-      <p>Always read and follow the label. Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes (MDR1-sensitive breeds) without your veterinarian's approval. Ask your veterinarian before use on cats, puppies, kittens, and pregnant, nursing or sick animals. Keep out of reach of children.</p>
-      <p>The information on this page is not a substitute for professional veterinary advice. Lifestyle photos are illustrative.</p>
-      <p>© 2026 Avermectin Pour-On Solution</p>
-    </div>
+<footer class="ftr" data-lib="footer-custom">
+  <div class="container">
+    <!-- LOGO: replace the text below with <img src="img/logo.png" alt="Brand name"> -->
+    <div class="brand">AVERMECTIN</div>
+    <p>Always read and follow the label. Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes (MDR1-sensitive breeds) without your veterinarian's approval. Ask your veterinarian before use on cats, puppies, kittens, and pregnant, nursing or sick animals. Keep out of reach of children.</p>
+    <p>This page is not a substitute for professional veterinary advice. Lifestyle photos are illustrative.</p>
+    <p>Avermectin Pour-On Solution - Copyright 2026 - All Rights Reserved</p>
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><div><b>Avermectin Pour-On</b><small>Once a month · dogs &amp; cats</small></div><a class="btn" href="#buy">Shop now</a></div>
-
 <script>
 (function(){
-  // dose finder
-  var w=document.getElementById('w'),wo=document.getElementById('w-out'),wu=document.getElementById('w-unit'),dout=document.getElementById('d-out'),bd=document.getElementById('buy-dose');
-  var unit='lb',K=0.45359237,bands=[[11,0.5],[22,1],[44,1.5],[88,3]],btns=[].slice.call(document.querySelectorAll('#bands button'));
-  function lbs(){return unit==='lb'?+w.value:+w.value/K}
-  function draw(){var lb=lbs(),i=0;while(i<3&&lb>bands[i][0])i++;var d=bands[i][1];
-    wo.textContent=(+w.value).toFixed(unit==='lb'?(w.value<10?1:0):1).replace(/\.0$/,'');wu.textContent=unit==='lb'?'lbs':'kg';
-    dout.textContent=d;bd.textContent=d+' ml';btns.forEach(function(b,j){b.classList.toggle('on',j===i)});
-    w.style.setProperty('--p',((w.value-w.min)/(w.max-w.min)*100)+'%')}
-  w.addEventListener('input',draw);
-  btns.forEach(function(b){b.addEventListener('click',function(){var lb=+b.dataset.lb;w.value=unit==='lb'?lb:(lb*K).toFixed(1);draw()})});
-  [].forEach.call(document.querySelectorAll('.seg button'),function(b){b.addEventListener('click',function(){if(b.dataset.unit===unit)return;var lb=lbs();unit=b.dataset.unit;
-    [].forEach.call(document.querySelectorAll('.seg button'),function(x){x.setAttribute('aria-pressed',x===b)});
-    if(unit==='kg'){w.min=1;w.max=40;w.step=0.1;w.value=Math.min(40,Math.max(1,lb*K)).toFixed(1)}else{w.min=2.2;w.max=88;w.step=0.1;w.value=Math.min(88,Math.max(2.2,lb)).toFixed(1)}
-    btns.forEach(function(x,j){var r=[['2.2 – 11 lbs','1 – 5 kg'],['11 – 22 lbs','5 – 10 kg'],['22 – 44 lbs','10 – 20 kg'],['44 – 88 lbs','20 – 40 kg']][j];x.querySelector('b').textContent=r[unit==='lb'?0:1]});draw()})});
-  draw();
-  // gallery
   var main=document.getElementById('gal-main'),th=[].slice.call(document.querySelectorAll('#gal-thumbs button'));
   th.forEach(function(b){b.addEventListener('click',function(){var i=b.querySelector('img');main.src=i.src;main.alt=i.alt;th.forEach(function(x){x.setAttribute('aria-current',x===b)})})});
-  // sticky cta
-  var st=document.getElementById('sticky'),buy=document.getElementById('buy');
-  function onS(){var r=buy.getBoundingClientRect();st.classList.toggle('show',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))}
-  window.addEventListener('scroll',onS,{passive:true});onS();
+  // the gallery sits under the headline on mobile and in the right column on desktop (same as the reference)
+  var g=document.getElementById('gal'),sm=document.getElementById('gal-slot-m'),sd=document.getElementById('gal-slot-d'),mq=window.matchMedia('(max-width:991px)');
+  function place(){if(mq.matches){sm.appendChild(g)}else{sd.insertBefore(g,sd.firstChild)}}
+  place();(mq.addEventListener?mq.addEventListener('change',place):mq.addListener(place));
 })();
 </script>
 </body>
