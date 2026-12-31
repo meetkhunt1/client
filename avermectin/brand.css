@@ -129,6 +129,7 @@ a{color:inherit}
 .bleed .cta-wrap{max-width:none}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:45px;align-items:stretch}
 .duo .gbox{max-width:none;margin:0}
+.duo--one{grid-template-columns:minmax(0,817px);justify-content:center}
 
 /* comparison */
 .vs{width:100%;max-width:820px;margin:40px auto 0;border-collapse:separate;border-spacing:0;background:#fff;border-radius:10px;overflow:hidden;text-align:center;font-size:19px}
