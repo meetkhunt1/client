@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="brand.css?v=202612311608">
+<link rel="stylesheet" href="brand.css?v=202612311629">
 </head>
 <body>
 
@@ -121,100 +121,71 @@
   </div>
 </section>
 
-<!-- what it covers (box slot) -->
-<section class="sec sec--cream center" data-lib="custom-box">
-  <div class="container">
-    <h2 class="h2">What It Covers</h2>
-    <p class="sub" style="color:var(--text)">Pests on the outside and parasites on the inside</p>
-    <div class="box" style="text-align:left">
-      <div class="box__media"><img src="img/avermectin-pour-on-flat-lay.webp" alt="Avermectin Pour-On Solution box and three single-dose tubes laid flat" width="1200" height="896" loading="lazy"></div>
-      <div class="box__r">
-        <ul class="box-list">
-          <li>Fleas</li>
-          <li>Ticks</li>
-          <li>Ear mites and mange mites</li>
-          <li>Lice</li>
-          <li>Roundworms and hookworms</li>
-        </ul>
-        <div class="cta-wrap">
+<!-- the problem: full-width split, photo runs to the left edge -->
+<section class="bleed bleed--cream" id="problem" data-lib="custom-problem">
+  <div class="bleed__media"><img src="img/dog-scratching-fleas.webp" alt="Dog sitting on a rug scratching behind its ear" width="1100" height="821" loading="lazy"></div>
+  <div class="bleed__body">
+    <div class="bleed__in">
+      <p class="eyebrow eyebrow--sm">The Problem</p>
+      <h2 class="h2 h2--xl">Scratching Is the Last Sign. Not the First.</h2>
+      <p class="bleed__p">Pets pick up parasites in the places they go every day: the yard, the park, shared bedding and other animals. Some you can see. Some you can't.</p>
+      <ul class="plist">
+        <li><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="5"/><path d="M12 8V4M7.500 10L4 7M16.500 10L20 7M7 14H3M21 14h-4M8.500 17.500L6 20M15.500 17.500L18 20"/></svg></span><div><b>Fleas &amp; Ticks</b><span>Picked up in grass, on walks and from other pets</span></div></li>
+        <li><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500M9 11h4M11 9v4"/></svg></span><div><b>Mites &amp; Lice</b><span>Ear mites and mange mites hide in the coat and ears</span></div></li>
+        <li><span class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16c3-6 5 4 8-2s5 4 8-2"/><path d="M4 9c3-6 5 4 8-2s5 4 8-2"/></svg></span><div><b>Worms</b><span>Roundworms and hookworms live out of sight</span></div></li>
+      </ul>
+      <div class="cta-wrap">
           <a class="cta cta--sm" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
         </div>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- never again -->
-<section class="sec center" data-lib="custom-never">
-  <div class="container">
-    <h2 class="h2" style="color:var(--ink)">Never Fight Over a Pill Again</h2>
-    <p class="sub sub--narrow" style="font-size:18px;line-height:23.4px">If a treatment is <strong>a struggle to give</strong>, it's the one that gets skipped. A pour-on goes on the skin, so there's nothing to swallow.</p>
-    <div class="never" style="text-align:left">
-      <div class="never__l">
-        <ul class="xlist">
-          <li>Tablets spat back out</li>
-          <li>Doses hidden in cheese, then found</li>
-          <li>Wrestling a wriggling pet</li>
-          <li>Missed months and forgotten doses</li>
-          <li>Scratching that keeps coming back</li>
-        </ul>
-        <div class="cta-wrap">
+<!-- pour-on vs pills: full-width split, photo runs to the right edge -->
+<section class="bleed bleed--flip" id="compare" data-lib="custom-compare">
+  <div class="bleed__media"><img src="img/dog-refusing-pill.webp" alt="Dog turning its head away from a tablet hidden in a piece of cheese" width="1100" height="821" loading="lazy"></div>
+  <div class="bleed__body">
+    <div class="bleed__in">
+      <p class="eyebrow eyebrow--sm">Pour-On vs. Pills &amp; Chews</p>
+      <h2 class="h2 h2--xl">Never Fight Over a Pill Again</h2>
+      <p class="bleed__p">If a treatment is a struggle to give, it's the one that gets skipped. A pour-on goes on the skin, so there's nothing to swallow.</p>
+      <table class="vs">
+        <thead><tr><th></th><th scope="col" class="vs__us">Avermectin Pour-On</th><th scope="col">Pills &amp; Chews</th></tr></thead>
+        <tbody><tr><th scope="row">Nothing to swallow</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">No hiding it in food</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">Works for pets that spit out tablets</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">Goes on the skin in seconds</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr></tbody>
+      </table>
+      <div class="cta-wrap">
           <a class="cta cta--sm" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
         </div>
-      </div>
-      <div class="never__img"><img src="img/dog-refusing-pill.webp" alt="Dog turning its head away from a tablet hidden in a piece of cheese" width="1100" height="821" loading="lazy"></div>
     </div>
   </div>
 </section>
 
-<!-- comparison -->
-<section class="sec sec--cream center" id="compare" data-lib="custom-compare">
-  <div class="container">
-    <h2 class="h2">Pour-On vs. Pills &amp; Chews</h2>
-    <p class="sub" style="color:var(--text)">Why owners of fussy pets switch to a treatment that goes on the skin</p>
-    <table class="vs">
-      <thead><tr><th></th><th scope="col" class="vs__us">Avermectin Pour-On</th><th scope="col">Pills &amp; Chews</th></tr></thead>
-      <tbody><tr><th scope="row">Nothing to swallow</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">No hiding it in food</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">Works for pets that spit out tablets</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr><tr><th scope="row">Goes on the skin in seconds</th><td class="vs__us"><span class="vs__y" aria-label="Yes"></span></td><td><span class="vs__n" aria-label="No"></span></td></tr></tbody>
-    </table>
-    <div class="cta-wrap" style="margin-left:auto;margin-right:auto">
-      <a class="cta cta--sm" href="#">Shop Now <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M7 12h9M12.500 8l4 4-4 4" stroke="#00a651" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <p class="cta-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> 30 Day Money Back Guarantee</p>
-    </div>
-  </div>
-</section>
-
-<!-- guarantee -->
-<section class="sec center" id="guarantee" data-lib="custom-guarantee">
+<!-- guarantee + safety -->
+<section class="sec sec--cream center" id="guarantee" data-lib="custom-guarantee">
   <div class="container">
     <h2 class="h2 h2--lg">Try Avermectin Pour-On Risk-Free</h2>
     <p class="sub" style="max-width:820px;margin-left:auto;margin-right:auto;margin-top:14px;color:var(--text)">Order today and use it as part of your pet's monthly routine. If it isn't right for you, you're covered.</p>
-    <div class="gbox gbox--line">
-      <div class="gbox__h">
-        <span class="seal seal--gold"><b>30</b><small>DAY</small></span>
-        <h3>30-Day Money-Back Guarantee</h3>
+    <div class="duo">
+      <div class="gbox">
+        <div class="gbox__h">
+          <span class="seal seal--gold"><b>30</b><small>DAY</small></span>
+          <h3>30-Day Money-Back Guarantee</h3>
+        </div>
+        <p class="gbox__p">If you're not satisfied for any reason, contact us within 30 days of your purchase for a full refund.</p>
       </div>
-      <p class="gbox__p">If you're not satisfied for any reason, contact us within 30 days of your purchase for a full refund.</p>
-    </div>
-  </div>
-</section>
-
-<!-- safety -->
-<section class="sec sec--cream center" id="safety" data-lib="custom-safety">
-  <div class="container">
-    <h2 class="h2 h2--lg">Use Avermectin Pour-On the Right Way</h2>
-    <p class="sub" style="max-width:820px;margin-left:auto;margin-right:auto;margin-top:14px;color:var(--text)">It takes a minute to apply. Please take one more to read who it is, and isn't, for.</p>
-    <div class="gbox">
-      <div class="gbox__h">
-        <span class="seal"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l15 6v11c0 10-6.500 17-15 21-8.500-4-15-11-15-21V11l15-6z"/><path d="M24 15v11M24 32v.500"/></svg></span>
-        <h3>Read Before the First Dose</h3>
+      <div class="gbox" id="safety">
+        <div class="gbox__h">
+          <span class="seal"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5l15 6v11c0 10-6.500 17-15 21-8.500-4-15-11-15-21V11l15-6z"/><path d="M24 15v11M24 32v.500"/></svg></span>
+          <h3>Read Before the First Dose</h3>
+        </div>
+        <ul>
+          <li><strong>Not for MDR1-sensitive breeds.</strong> Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval.</li>
+          <li><strong>Ask your vet first</strong> for cats, puppies, kittens, very small pets, and pregnant, nursing or sick animals.</li>
+          <li><strong>Dose by weight, never more.</strong> If your pet drools, wobbles or trembles, wash the area and call your vet straight away.</li>
+        </ul>
       </div>
-      <ul>
-        <li><strong>Not for MDR1-sensitive breeds.</strong> Do not use on Collies, Australian Shepherds, Shetland Sheepdogs, Old English Sheepdogs or their mixes without your vet's approval. These dogs can be poisoned by avermectins.</li>
-        <li><strong>Ask your vet first</strong> for cats, puppies, kittens, very small pets, and pregnant, nursing or sick animals.</li>
-        <li><strong>Dose by weight, never more.</strong> If your pet drools, wobbles, trembles or seems unusually tired, wash the area with mild soap and water and call your vet straight away.</li>
-      </ul>
     </div>
   </div>
 </section>
