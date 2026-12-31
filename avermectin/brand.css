@@ -54,7 +54,7 @@ a{color:inherit}
 .gal__thumbs button{padding:0;border:2px solid transparent;border-radius:4px;background:none;cursor:pointer;overflow:hidden;display:block}
 .gal__thumbs button[aria-current=true]{border-color:var(--red)}
 .gal__thumbs img{width:100%;aspect-ratio:81/76;object-fit:cover}
-.dosecard{max-width:460px;margin:36px auto 0;text-align:left;background:#f0f2f5;border-radius:12px;padding:14px 18px;font-size:15px;line-height:1.45}
+.dosecard{max-width:460px;margin:36px auto 0;text-align:left;background:#f0f2f5;border-radius:10px;padding:14px 18px;font-size:15px;line-height:1.45}
 .dosecard b{display:block;font-size:15px;margin-bottom:6px}
 .dosecard table{width:100%;border-collapse:collapse}
 .dosecard td{padding:5px 0;border-top:1px solid #dfe2e7}
@@ -72,9 +72,9 @@ a{color:inherit}
 .feat{display:flex;gap:30px;align-items:center;margin-top:44px}
 .feat__media{flex:0 0 48%;max-width:48%;position:relative;padding-bottom:46px}
 .feat__media > img{width:100%;aspect-ratio:546/496;object-fit:cover;border-radius:10px}
-.feat__tag{position:absolute;left:72px;bottom:0;display:flex;align-items:center;gap:8px;background:#fff;padding:0 18px 0 0;border-radius:6px;font-size:23px;line-height:27px;font-weight:700}
+.feat__tag{position:absolute;left:72px;bottom:0;display:flex;align-items:center;gap:8px;background:#fff;padding:0 18px 0 0;border-radius:10px;font-size:23px;line-height:27px;font-weight:700}
 .sec--cream .feat__tag{background:var(--cream)}
-.feat__tag img{width:109px;height:109px;object-fit:cover;border-radius:8px;border:2px solid #fff}
+.feat__tag img{width:109px;height:109px;object-fit:cover;border-radius:10px;border:2px solid #fff}
 .feat__list{flex:1;padding-left:20px}
 .feat__item{display:flex;gap:16px;align-items:flex-start;padding:30px 0}
 .feat__item + .feat__item{border-top:1px solid var(--line);margin-left:60px;padding-left:0}
@@ -85,7 +85,7 @@ a{color:inherit}
 
 /* possibilities */
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:44px;text-align:left}
-.card img{width:100%;aspect-ratio:263/253;object-fit:cover;border-radius:3px 3px 0 0}
+.card img{width:100%;aspect-ratio:263/253;object-fit:cover;border-radius:10px}
 .card h3{font-size:24px;line-height:30px;font-weight:700;color:var(--dark);margin-top:14px}
 .card p{font-size:20px;line-height:29px;margin-top:6px}
 
@@ -165,7 +165,7 @@ a{color:inherit}
 /* reviews (photo, stars, quote headline, rule, text, name) */
 .revs{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 15px;margin-top:44px;text-align:left}
 .rev{flex:0 0 calc((100% - 30px)/3);max-width:calc((100% - 30px)/3)}
-.rev img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.rev img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px}
 .stars{display:flex;gap:1px;margin:16px 0 8px}
 .stars svg{width:20px;height:20px;fill:#e8912d}
 .rev__h{font-size:23px;line-height:30px;font-weight:600;color:var(--dark);letter-spacing:-.01em;padding-bottom:8px;border-bottom:1px solid #9a9a9a}
@@ -207,7 +207,7 @@ a{color:inherit}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -4px 18px rgba(0,0,0,.14);transform:translateY(110%);transition:transform .25s ease}
 .sticky.show{transform:none}
 .sticky__in{max-width:1170px;margin:0 auto;padding:10px 15px;display:flex;align-items:center;gap:14px}
-.sticky__in > img{width:56px;height:56px;border-radius:8px;object-fit:cover;flex:none}
+.sticky__in > img{width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none}
 .sticky__t{flex:1;min-width:0;line-height:1.25}
 .sticky__t b{display:block;font-size:18px;color:var(--dark)}
 .sticky__t span{font-size:14px;color:#555}
@@ -321,7 +321,7 @@ a{color:inherit}
   .steps{margin-top:22px;text-align:left}
   .step{display:grid;grid-template-columns:112px 1fr;column-gap:14px;align-items:center;text-align:left}
   .step + .step{margin-top:14px}
-  .step img{grid-row:1/3;aspect-ratio:1/1;border-radius:8px}
+  .step img{grid-row:1/3;aspect-ratio:1/1;border-radius:10px}
   .step h3{margin-top:0;align-self:end;font-size:18px;line-height:22px}
   .step p{margin:4px 0 0;max-width:none;align-self:start;font-size:15px;line-height:21px}
   .dosecard{margin-top:24px}
@@ -349,3 +349,8 @@ a{color:inherit}
   .sticky__t span{display:none}
   .sticky__in{gap:10px}
 }
+/* DRAFT PROTECTION (remove this block, the .draftmark div and the script in <head> when the page is paid for) */
+html.draft body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html.draft img{-webkit-user-drag:none;pointer-events:none}
+.draftmark{position:fixed;inset:0;z-index:40;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='120' text-anchor='middle' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%2314213d' fill-opacity='.09'%3EDRAFT PREVIEW%3C/text%3E%3C/svg%3E")}
+@media print{body{display:none!important}}
